@@ -63,3 +63,37 @@ El **módulo de postprocesado** está conectado al módulo de votación, de que 
 ## Los cambios propuestos son:
 * En el **módulo de votación**, a la hora de la creación de esta, permitiremos incluir la posibilidad de elegir que tipo de postprocesado quiere el creador de la votación que se efectúe. En especial, será incluida como nueva forma de postprocesado la "Regla de la paridad" que se encarga de hacer una asignación de escaños a los candidatos de las options siguiendo ley de la paridad. Es decir, reparte los escaños entre los candidatos según su orden en la lista y alternando entre hombres y mujeres. Esta nueva regla será creada en el **módulo de postprocesado** donde se tendrá que implementar diferentes métodos para primero, saber cuál es el tipo elegido por el creador de la votación, luego si ha sido esta regla elegida, crear un método para efectuar el conteo de los votos aplicando esta regla y, tras esto, hacer que estos resultados sean mandados al módulo de votación. En el **módulo de visualizer**, mostraremos de manera sencilla estos resultados para que el creador de la votación puede ver de manera visual como ha acabado la votación y pueda tratar este resultado de la manera que él vea conveniente. Otro de los problemas que hemos encontrado, es que un usuario sólo puede acceder a su votación ofreciéndole una url en específico para una votación pero no tiene la posibilidad de visualizar todas las votaciones en las que se le permite votar si no que deben de ofrecerle una url por cada votación. Por ello, en el **módulo de cabina**, implementaremos un paso entre el logueo para la identificación y el acceder a la votación específica para votar. Entre estos pasos, accediendo a una url genérica, podrá visualizar un listado de todas las votaciones a la que puede acceder facilitando esta acción tanto a los usuarios como a las personas que crean las votaciones dado que así no debe de ofrecer una url a cada usuario pudiendo ser alguno de ellos olvidados. Ahora, el usuario podrá acceder a esta url y ver en cada momento si tiene alguna votación pendiente de votar. 
 
+# Visión global del proceso de desarrollo
+
+El proceso de desarrollo empeza por la definición de las tareas. Utilizabamos la herramienta de github.com en la pestaña _Projects_ para hacerlo. Dividiendo el trabajo en tareas, nos repartimos las tareas de desarollo y de documentación para que cada uno tenga tareas de los dos tipos asignadas. 
+
+## El ejemplo de la implementacion de la ley de la paridad
+
+La implementacion de la ley de la paridad(tarea #1), que consiste en añadir una opcion de postprocesado de los votes necesitaba por cierto la programmacion del algoritmo de postprocesado pero diversificando el grupo de posibilidades de postprocesado tenía que juntar su implementacion con la implementacion de la tarea #6 que consiste en añadir la posibilidad de elegir el tipo de postprocesionado. De hecho, con una segunda posibilidad de postprocesado, el usuario que cree una votacion tendriá que tener una manera de selecionar cual de la ley d'hondt, ya implementadaa, y la ley de la paridad prefierará utilizar.
+
+Por eso, primeramente tenía que planificar este dos tareas juntas, creando primeramente la tarea #6, añadiendo un campo postprocesado en la creacion y modificacion de una votación y creando una lista desplegable para elegir la solucion deseada.
+
+
+# Entorno de desarrollo
+
+El entorno de desarollo de cada miembro del equipo es el mismo, primeramente trabajando en una partición de disco duro con el sistema operativo Ubuntu 20.04.3 LTS (Verificar)
+   Siguendo el [Tutorial de installación de Decide](https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide_21-22) disponible aquí, se instala todo el software requisito para poder ejecutar la applicacion decide.
+
+(DESCRIBIR)
+
+   Una vez la applicacion funcional con todas las pruebas funcionando se puede installar el software relacionado al propio desarollo. El equipo utilizaba Visual Studio Code 1.61.2 como IDE y Git 2.25.1 como software de control de versiones.(Verificar) Se instalaba Python 3.8.8 
+
+Siguen todas las versiones de los componentes necesarios a la ejecuccion del proyecto:
+* Django==2.0
+* pycryptodome==3.6.6
+* djangorestframework==3.7.7
+* django-cors-headers==2.1.0
+* requests==2.18.4
+* django-filter==1.1.0
+* psycopg2-binary==2.8.6
+* django-rest-swagger==2.2.0
+* coverage==4.5.2
+* django-nose==1.4.6
+* jsonnet==0.12.1
+
+La lista de este componentes es escribida en el documento "requirements.txt" a la base del proyecto para que cada miembro del equipo utiliza las mismas versiones. Eso permite minimizar las erores relacionadas a versiones.
