@@ -11,11 +11,36 @@
 # Resumen de total de reuniones empleadas en el equipo
 Se han realizado 5 reuniones virtuales y el tiempo empleado en dichas reuniones ha sido de 7 horas
 # Actas de las reuniones
-## Reunion 01/11
+## Reunión 01/11
 * Asistentes: Luis Chacón Romero, Valentin Excoffier, Álvaro Frías Balbuena, Manuel Antonio Romero Caro, Miguel Emmanuel Saavedra Gómez
 * Resumen: Discusión sobre los aumentos a realizar cada uno y comprobación de entornos bien configurados.
 * Conclusiones:
-> *  Se acuerdan los diferentes cargos, aparte del obviado de programadores, dentro del equipo, que constará de un Project Manager que ha recaído sobre Álvaro y un Secretario que será Manuel 
+    *  Se acuerdan los diferentes cargos, aparte del obviado de programadores, dentro del equipo, que constará de un Project Manager que ha recaído sobre Álvaro y un Secretario que será Manuel 
+    *  Comprobación exitosa de los entornos de trabajo de todos los integrantes del equipo
+    *  Se han definido los aumentos a realizar por cada persona tras un brainstorming de ideas
+## Reunión 16/11
+* Asistentes: Luis Chacón Romero, Valentin Excoffier, Álvaro Frías Balbuena, Manuel Antonio Romero Caro, Miguel Emmanuel Saavedra Gómez
+* Resumen: Discusión sobre la nomenclatura utilizada en el proyecto, división de documentación y creación de tareas en GitHub.
+* Conclusiones:
+    *  Se ha decidido la nomenclatura de las ramas y el funcionamiento esperado de GitHub por parte del equipo 
+    *  Se ha revisado la documentación a entregar y dividido ésta entre los integrantes del grupo.
+    *  Se han revisado las dependencias entre los aumentos propuestos, se han definido mejor estos y creado las tareas de GitHub correspondientes.
+## Reunión 06/12
+* Asistentes: Luis Chacón Romero, Valentin Excoffier, Álvaro Frías Balbuena, Manuel Antonio Romero Caro
+* Resumen: Reunión de emergencia por la renuncia de Miguel en esta asignatura.
+* Conclusiones:
+    *  Se ha reorganizado el trabajo considerando las dependencias de las tareas, la carga de trabajo e intentando que esta situación no afecte al proyecto. 
+    *  Se han creado nuevas tareas y modificado anteriores para organizar mejor el trabajo con esta situación.
+    *  Se han revisado las dependencias entre los aumentos propuestos, se han definido mejor estos y creado las tareas de GitHub correspondientes.
 
+## Reunión 16/12
+* Asistentes: Luis Chacón Romero, Valentin Excoffier, Álvaro Frías Balbuena, Manuel Antonio Romero Caro
+* Resumen: .
+* Conclusiones:
+    *  Se ha reorganizado el trabajo considerando las dependencias de las tareas, la carga de trabajo e intentando que esta situación no afecte al proyecto. 
+    *  Se han creado nuevas tareas y modificado anteriores para organizar mejor el trabajo con esta situación.
+    *  Se han revisado las dependencias entre los aumentos propuestos, se han definido mejor estos y creado las tareas de GitHub correspondientes.
+
+ 
 
  
