@@ -28,7 +28,7 @@ Por último, procederemos a exponer el número de horas invertidas por el equipo
 |Miembros del equipo	     | Commit |  Test  |           Incremento                | Horas invertidas
 | --                         |  --    |  --    |               --                    |      --
 |Frías Balbuena, Alvaro      |   x    |   x    |   Listado de votaciones en cabina   |       x
-|Chacón Romero, Luís         |   x    |   x    |        Regla de paridad             |       x
+|Chacón Romero, Luís         |   x    |   x    |        Ley D'Hondt             |       x
 |Excoffier, Valentin         |   x    |   x    |Traducción al francés y modificación en votación para elegir regla de postpocesado|    x
 |Romero Caro, Manuel Antonio |   x    |   x    |   Mostrar de manera visual los votos efectuados    |     x
 
@@ -65,23 +65,22 @@ El **módulo de postprocesado** está conectado al módulo de votación, de que 
 
 # Visión global del proceso de desarrollo
 
-El proceso de desarrollo empeza por la definición de las tareas. Utilizabamos la herramienta de github.com en la pestaña _Projects_ para hacerlo. Dividiendo el trabajo en tareas, nos repartimos las tareas de desarollo y de documentación para que cada uno tenga tareas de los dos tipos asignadas. 
+El proceso de desarrollo empieza por la definición de las tareas. Utilizábamos la herramienta de github.com en la pestaña _Projects_ para hacerlo. Dividiendo el trabajo en tareas, nos repartimos las tareas de desarrollo y de documentación para que cada uno tenga tareas de los dos tipos asignadas. 
 
-## El ejemplo de la implementacion de la ley de la paridad
+## El ejemplo de la implementación de la ley D'Hondt
+La implementación de la Ley D'Hondt(tarea #1), que consiste en añadir una opción de postprocesado de los votes necesitaba por cierto la programación del algoritmo de postprocesado pero diversificando el grupo de posibilidades de postprocesado tenía que juntar su implementación con la implementación de la tarea #6 que consiste en añadir la posibilidad de elegir el tipo de postprocesado. De hecho, con una segunda posibilidad de postprocesado, el usuario que cree una votación tendría que tener una manera de seleccionar cual de la ley d'hondt, ya implementada, y la ley de la paridad prefierará utilizar.
 
-La implementacion de la ley de la paridad(tarea #1), que consiste en añadir una opcion de postprocesado de los votes necesitaba por cierto la programmacion del algoritmo de postprocesado pero diversificando el grupo de posibilidades de postprocesado tenía que juntar su implementacion con la implementacion de la tarea #6 que consiste en añadir la posibilidad de elegir el tipo de postprocesionado. De hecho, con una segunda posibilidad de postprocesado, el usuario que cree una votacion tendriá que tener una manera de selecionar cual de la ley d'hondt, ya implementadaa, y la ley de la paridad prefierará utilizar.
-
-Por eso, primeramente tenía que planificar este dos tareas juntas, creando primeramente la tarea #6, añadiendo un campo postprocesado en la creacion y modificacion de una votación y creando una lista desplegable para elegir la solucion deseada.
+Por eso, primeramente tenía que planificar este dos tareas juntas, creando primeramente la tarea #6, añadiendo un campo postprocesado en la creación y modificación de una votación y creando una lista desplegable para elegir la solución deseada.
 
 
 # Entorno de desarrollo
 
-El entorno de desarollo de cada miembro del equipo es el mismo, primeramente trabajando en una partición de disco duro con el sistema operativo Ubuntu 20.04.3 LTS (Verificar)
+El entorno de desarrollo de cada miembro del equipo es el mismo, primeramente trabajando en una partición de disco duro con el sistema operativo Ubuntu 20.04.3 LTS (Verificar)
    Siguendo el [Tutorial de installación de Decide](https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide_21-22) disponible aquí, se instala todo el software requisito para poder ejecutar la applicacion decide.
 
 (DESCRIBIR)
 
-   Una vez la applicacion funcional con todas las pruebas funcionando se puede installar el software relacionado al propio desarollo. El equipo utilizaba Visual Studio Code 1.61.2 como IDE y Git 2.25.1 como software de control de versiones.(Verificar) Se instalaba Python 3.8.8 
+   Una vez la aplicación funcional con todas las pruebas funcionando se puede instalar el software relacionado al propio desarrollo. El equipo utilizaba Visual Studio Code 1.61.2 como IDE y Git 2.25.1 como software de control de versiones.(Verificar) Se instalaba Python 3.8.8 
 
 Siguen todas las versiones de los componentes necesarios a la ejecuccion del proyecto:
 * Django==2.0
@@ -96,4 +95,4 @@ Siguen todas las versiones de los componentes necesarios a la ejecuccion del pro
 * django-nose==1.4.6
 * jsonnet==0.12.1
 
-La lista de este componentes es escribida en el documento "requirements.txt" a la base del proyecto para que cada miembro del equipo utiliza las mismas versiones. Eso permite minimizar las erores relacionadas a versiones.
+La lista de este componentes es escrita en el documento "requirements.txt" a la base del proyecto para que cada miembro del equipo utiliza las mismas versiones. Eso permite minimizar las errores relacionadas a versiones.
