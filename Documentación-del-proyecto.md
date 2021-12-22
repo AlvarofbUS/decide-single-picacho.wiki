@@ -117,7 +117,7 @@ En el caso en el que tengamos que solucionar alguna incidencia interna debido a 
     3. Una vez que ha sido solventado el problema se avisará al resto de miembros para que revisen la solución propuesta.
 
     4. Por último, si el problema se ha solucionado con éxito se cerrará la Issue, escribiendo un comentario con la solución propuesta.
-#Propuesta de cambio
+# Propuesta de cambio
 Se va a explicar como realizar una propuesta de cambio. Primero vamos al repositorio "/decide-single-picacho" y obtenemos la URL, la cual utilizaremos para clonar con git clone en nuestro ordenador. Después se tendrán que modificar los archivos que dependen del dispositivo como el LocalSettings.
 Tras haber realizado lo anterior nos creamos una rama gracias a git branch y nos ponemos a dicha rama con git checkout. Cuando se haya cambiado de rama podemos empezar a modificar los archivos del repositorio para hacer el cambio deseado.
 Después de comprobar que el cambio realizado funciona correctamente y no da ningún problema, usamos el comando git commit, en el cual se explicará brevemente dicho cambio, y luego se usará git push para subirlo a la rama de nuestro repositorio.
