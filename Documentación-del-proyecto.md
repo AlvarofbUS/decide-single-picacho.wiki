@@ -105,7 +105,7 @@ En el caso en el que tengamos que solucionar alguna incidencia interna debido a 
 
     1. Un miembro identifica un fallo en la aplicación, concretamente en el módulo de postprocesado:
         - Ir a GitHub, a nuestro repositorio decide-single-picacho.
-        - Crear una Issue del siguiente modo: el titúlo será "Problema PostProcesado" seguido de un comentario en el que se quede claro en       
+        - Crear una Issue del siguiente modo: el título será "Problema PostProcesado" seguido de un comentario en el que se quede claro en       
           que parte del módulo se encuentra el error para que de este modo sea más fácil encontrarlo.
         - En la descripción del mensaje se notificará el problema encontrado además de una posible solución en el que caso de que la persona  
           que encontrase el error la tuviera.
