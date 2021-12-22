@@ -96,3 +96,23 @@ Siguen todas las versiones de los componentes necesarios a la ejecuccion del pro
 * jsonnet==0.12.1
 
 La lista de este componentes es escrita en el documento "requirements.txt" a la base del proyecto para que cada miembro del equipo utiliza las mismas versiones. Eso permite minimizar las errores relacionadas a versiones.
+
+
+#Gestión de incidencias 
+
+Forma de gestionar incidencias internas
+En el caso en el que tengamos que solucionar alguna incidencia interna debido a un fallo de un integrante del equipo, se creará una Issue que se asignará al miembro o miembros relacionados con el error. El proceso a seguir será el siguiente:
+
+    1. Un miembro identifica un fallo en la aplicación, concretamente en el módulo de postprocesado:
+        - Ir a GitHub, a nuestro repositorio decide-single-picacho.
+        - Crear una Issue del siguiente modo: el titúlo será "Problema PostProcesado" seguido de un comentario en el que se quede claro en       
+          que parte del módulo se encuentra el error para que de este modo sea más fácil encontrarlo.
+        - En la descripción del mensaje se notificará el problema encontrado además de una posible solución en el que caso de que la persona  
+          que encontrase el error la tuviera.
+
+    2. El miembro o miembros asignados a resolver la Issue serán notificados mediante el grupo de discord, de todos modos verán la Issue 
+       creada en el repositorio del proyecto asignada a su persona con la información descrita anteriormente para solucionar el problema.
+
+    3. Una vez que ha sido solventado el problema se avisará al resto de miembros para que revisen la solución propuesta.
+
+    4. Por último, si el problema se ha solucionado con éxito se cerrará la Issue, escribiendo un comentario con la solución propuesta.
