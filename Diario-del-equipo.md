@@ -18,6 +18,12 @@ Se han realizado 5 reuniones virtuales y el tiempo empleado en dichas reuniones 
     *  Se acuerdan los diferentes cargos, aparte del obviado de programadores, dentro del equipo, que constará de un Project Manager que ha recaído sobre Álvaro y un Secretario que será Manuel 
     *  Comprobación exitosa de los entornos de trabajo de todos los integrantes del equipo
     *  Se han definido los aumentos a realizar por cada persona tras un brainstorming de ideas
+## Reunión 06/11
+* Asistentes: Luis Chacón Romero, Valentin Excoffier, Álvaro Frías Balbuena, Manuel Antonio Romero Caro, Miguel Emmanuel Saavedra Gómez
+* Resumen: Discusión sobre lo acordado y definición de plazos y tareas a realizar.
+* Conclusiones:
+    *  Se ha definido algunas buenas practicas para este proyecto con respecto a los plazos. 
+    *  Se ha concluido la importancia de cada tarea y definido a grandes rasgos las tareas que se han propuesto y revisado los comentarios del profesor.
 ## Reunión 16/11
 * Asistentes: Luis Chacón Romero, Valentin Excoffier, Álvaro Frías Balbuena, Manuel Antonio Romero Caro, Miguel Emmanuel Saavedra Gómez
 * Resumen: Discusión sobre la nomenclatura utilizada en el proyecto, división de documentación y creación de tareas en GitHub.
