@@ -121,6 +121,7 @@ Cuando no haya ningún cambio más que hacer y pase todos los tests, es hora de 
 # Conclusión y trabajo futuro
 ## Conclusiones
 Participar en un proyecto con un software y entorno totalmente nuevo y con tecnologías que nunca hemos utilizado ha supuesto una carga inicial de tiempo empleado en el proyecto bastante grande y una fluidez menor, puesto que no lográbamos entender perfectamente el proyecto como para poder modificarlo con seguridad.
+
 El principal problema que se ha presentado es la salida del grupo de 2 participantes lo cual hizo más duro el proyecto ya que se tuvieron que modificar las tareas para poder cuadrar las mejoras, lo cual supuso un esfuerzo mayor inesperado. Por tanto, nos hemos dado que se necesita una buena comunicación desde el inicio del proyecto para poder saber que las metas de todos coinciden y no dejarán el proyecto. 
 ## Mejoras propuestas a futuro
  * Implementación de una interfaz donde se pueda acceder a todas las funcionalidades del proyecto sin escribir ninguna URL.
