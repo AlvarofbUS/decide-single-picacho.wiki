@@ -97,7 +97,7 @@ Siguen todas las versiones de los componentes necesarios a la ejecuccion del pro
 
 La lista de este componentes es escrita en el documento "requirements.txt" a la base del proyecto para que cada miembro del equipo utiliza las mismas versiones. Eso permite minimizar las errores relacionadas a versiones.
 
-#Gestión de incidencias 
+# Gestión de incidencias 
 
 Forma de gestionar incidencias internas
 
