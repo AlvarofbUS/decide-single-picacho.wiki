@@ -29,7 +29,7 @@ Por último, procederemos a exponer el número de horas invertidas por el equipo
 | --                         |  --    |  --    |               --                    |      --
 |Frías Balbuena, Alvaro      |   x    |   x    |   Listado de votaciones en cabina   |       x
 |Chacón Romero, Luís         |   x    |   x    |        Ley D'Hondt             |       x
-|Excoffier, Valentin         |   x    |   x    |Traducción al francés y modificación en votación para elegir regla de postpocesado|    x
+|Excoffier, Valentin         |   x    |   x    |Traducción al francés y modificación en votación para elegir regla de postprocesado|    x
 |Romero Caro, Manuel Antonio |   x    |   x    |   Mostrar de manera visual los votos efectuados    |     x
 
 # Descripción del sistema
@@ -56,7 +56,7 @@ Por otro lado, tenemos el **módulo de Cabina** que se encarga de presentar una 
 
 El **módulo de votación** se encarga de procesar la información que el usuario ha introducido en el módulo de cabina, para posteriormente, enviarla al **módulo de mixnet** donde se lleva a cabo el cifrado de todos los datos y se envía al módulo de postprocesado.
 
-El **módulo de postprocesado** está conectado al módulo de votación, de que recibe los datos, y a quién envía los datos una vez han sido tratados. Los datos se presentan al módulo de postprocesado en un formato de tipo JSON, compuesto por las claves option que corresponde a las diferentes respuestas a una pregunta, 'number' que se corresponde con el número de esa respuesta dentro de la question y 'votes' que se corresponde con el número de votos que ha recibido cada pregunta. Con estos datos, los trata según el método elegido, regla de paridad, ley D'Hondt, etc. y tras esto, lo manda al módulo de votación.
+El **módulo de postprocesado** está conectado al módulo de votación, de que recibe los datos, y a quién envía los datos una vez han sido tratados. Los datos se presentan al módulo de postprocesado en un formato de tipo JSON, compuesto por las claves 'option' que corresponde a las diferentes respuestas a una pregunta, 'number' que se corresponde con el número de esa respuesta dentro de la question y 'votes' que se corresponde con el número de votos que ha recibido cada pregunta. Con estos datos, los trata según el método elegido, regla de paridad, ley D'Hondt, etc. y tras esto, lo manda al módulo de votación.
 
  El **módulo de visualización** es un frontend en el que se muestran los resultados finales de la votación para poder visualizar de manera sencilla los votos realizados por los diferentes usuarios implicados en la votación.
 
