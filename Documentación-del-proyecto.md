@@ -65,7 +65,9 @@ El **módulo de postprocesado** está conectado al módulo de votación, de que 
 
 # Visión global del proceso de desarrollo
 
-El proceso de desarrollo empieza por la definición de las tareas. Utilizábamos la herramienta de github.com en la pestaña _Projects_ para hacerlo. Dividiendo el trabajo en tareas, nos repartimos las tareas de desarrollo y de documentación para que cada uno tenga tareas de los dos tipos asignadas. 
+El proceso de desarrollo empieza por la definición de las tareas. Utilizábamos la herramienta de github.com en la pestaña _Projects_ para hacerlo. Dividiendo el trabajo en tareas, nos repartimos las tareas de desarrollo y de documentación para que cada uno tenga tareas de los dos tipos asignadas, tan sobre la documentacion que de programacion. Una vez las tareas repartidas, cada uno tenia que documentarse sobre su tarea, las tecnologias disponibles en Django para obtener el resultado deseado, y pensar a que otro compañero su tarea es relacionada.Por ejemplo, la tarea #1 de implementacion de la ley d'Hondt es muy relacionada con la tarea #6 permitiendo la eleccion del metodo de postprocesando.
+Cada tarea es dividida por el membre del equipo quien trabaja en el en tan sub tareas necesarias para tener un vista simple y preciso de las etapas que seguir para implementar, testar y desplieguar sus tareas. Trabajando con la herramienta Git, la organizacion del codigo se hice de antemanos del desarollo de las _features_ . En efecto, la rama master quedaba primeramente sin modificacion. Creabamos la rama develop desde master y las ramas relacionadas a cada tareas desde develop despues algunos ligeros commit de ajustes para permitir una base homogénéo a cada tarea. Las ramas especificas a las tareas se llaman _feature/task_NUMERODETAREA_ y en estes solo se desarollan modificaciones especificadas al _Issue_ relacionado. El desarollador hace commits y le _push_ hasta el remote de Git cuando proporciona resultados suficientes en local. Despues la rama se _merge_ en la rama develop cuando la _feature_ esta completa o en una rama que necesita el cambio echo para su propio desarollo, como por el ejemplo de las tareas #1 y #6 relacionado arriba. De la rama develop se hacen las pruebas y refactorizaciones potenciales y migraciones para que el codigo _mergado_ en master sea solo codigo 100% funcional y limpio.
+
 
 ## El ejemplo de la implementación de la ley D'Hondt
 La implementación de la Ley D'Hondt(tarea #1), que consiste en añadir una opción de postprocesado de los votes necesitaba por cierto la programación del algoritmo de postprocesado pero diversificando el grupo de posibilidades de postprocesado tenía que juntar su implementación con la implementación de la tarea #6 que consiste en añadir la posibilidad de elegir el tipo de postprocesado. De hecho, con una segunda posibilidad de postprocesado, el usuario que cree una votación tendría que tener una manera de seleccionar la Ley D'Hondt.
@@ -75,7 +77,7 @@ Por eso, primeramente tenía que planificar este dos tareas juntas, creando prim
 
 # Entorno de desarrollo
 
-El entorno de desarrollo de cada miembro del equipo es el mismo, primeramente trabajando en una partición de disco duro con el sistema operativo Ubuntu 20.04.3 LTS (Verificar)
+El entorno de desarrollo de cada miembro del equipo es el mismo, primeramente trabajando en una partición de disco duro con el sistema operativo Ubuntu 20.04.3 LTS
    Siguendo el [Tutorial de installación de Decide](https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide_21-22) disponible aquí, se instala todo el software requisito para poder ejecutar la applicacion decide.
 
 (DESCRIBIR)
