@@ -65,6 +65,31 @@ El **módulo de postprocesado** está conectado al módulo de votación, de que 
 
 # Visión global del proceso de desarrollo
 
+Para explicar la visión global del proceso de desarrollo vamos a poner como ejemplo como se ha implementado el algoritmo de recuento de votos el cual se encuentra en el módulo de postprocesado. El funcionamiento de este algoritmo se basa en repartir un número de escaños asignados a una votación por medio de la ley D’Hont.
+Para asignar las tareas a realizar y llevar un control de las mismas se ha utilizado Github. Gracias a esta herramienta definimos las tareas, las asignamos a los miembros correspondientes y sabemos en que estado se encuentran en todo momento. En el caso de la funcionalidad que estamos poniendo de ejemplo se crean dos tareas: 
+-	Implementar ley d’hont.
+-	Test ley d’hont.
+A lo largo de la realización de la funcionalidad podría haber más tareas relacionadas como la solución de bug, pero estas son las prioritarias para su desempeño.
+Una vez creada la Issue en el tablero de Github cuyo estado siendo To Do, el miembro al que se le ha asignado la tarea es el responsable de decidir cuándo y como desarrollarla en función de las etiquetas de prioridad que tenga la Issue. Una vez que se dispone a empezar, lo primero que debe hacer es crear la rama correspondiente a esa tarea desde develop, esta es descrita según el id de la Issue, en el caso de que el id fuera #22 la rama en cuestión se denominaría feature/task-22 y posteriormente nos situaríamos en la rama recientemente creada, esto se realizaría gracias a los comandos:
+
+git branch feature/task-22 
+git checkout feature/task-22
+
+Una vez comience a trabajar en la tarea se desplazada a la columna  In progress, el desarrollador encargado de la tarea irá subiendo los cambios que vaya creyendo conveniente a su rama en local y posteriormente en remoto, esto se realiza mediante los comandos:
+
+Git commit 
+Git push
+
+Cuando comprueba que la funcionalidad implementada carece de fallos y funciona correctamente procede a notificar a los distintos miembros del grupo mediante los canales de comunicación whatsapp o discord del estado en el que se encuentra su tarea y a desplazar la Issue a la columna In review. Los demás miembros una vez han sido avisados revisan la tarea realizada por el compañero y una vez dan todos su consentimiento esta rama se mergea a develop con el fin de no subir código erróneo a una de las ramas principales, esto se realiza mediante los siguientes comandos:
+
+Git checkout develop 
+Git fetch
+Git merge feature/task-22
+
+Posteriormente se solucionarían los conflictos en el caso de que los hubiera, se desplazaría la tarea a la columna Done y se cerraría la Issue. Con esto ya tendríamos implementado correctamente el algoritmo de la Ley d’hont en develop como esta tarea depende de otras como elegir este método de recuento y mostrar los resultados según el mismo se queda en develop hasta que es integrado con sus tareas dependientes, una vez que funciona en develop todo correcto se mergea el código 100 % limpio a master y será esta rama la que será desplegada. 
+
+
+
 El proceso de desarrollo empieza por la definición de las tareas. Utilizábamos la herramienta de github.com en la pestaña _Projects_ para hacerlo. Dividiendo el trabajo en tareas, nos repartimos las tareas de desarrollo y de documentación para que cada uno tenga tareas de los dos tipos asignadas, tan sobre la documentacion que de programacion. Una vez las tareas repartidas, cada uno tenia que documentarse sobre su tarea, las tecnologias disponibles en Django para obtener el resultado deseado, y pensar a que otro compañero su tarea es relacionada. Por ejemplo, la tarea #1 de implementación de la ley d'Hondt está muy relacionada con la tarea #6 permitir la elección del método de postprocesado.
 
 Cada tarea es asignada a un miembro del equipo quien trabaja en sus tareas necesarias para tener un vista simple y precisa de las etapas que seguir para implementar, testar y desplegar sus tareas. Trabajando con la herramienta Git, la organización del código se hizo mediante la creación de las _features_ . En efecto, la rama master quedaba primeramente sin modificación. Creábamos la rama develop desde master y las ramas relacionadas a cada tareas desde develop despues algunos ligeros commit de ajustes para permitir una base homogénéo a cada tarea. Las ramas especificas a las tareas se llaman _feature/task_NUMERODETAREA_ y en estes solo se desarollan modificaciones especificadas al _Issue_ relacionado. El desarollador hace commits y le _push_ hasta el remote de Git cuando proporciona resultados suficientes en local. Despues la rama se _merge_ en la rama develop cuando la _feature_ esta completa o en una rama que necesita el cambio echo para su propio desarollo, como por el ejemplo de las tareas #1 y #6 relacionado arriba. De la rama develop se hacen las pruebas y refactorizaciones potenciales y migraciones para que el codigo _mergado_ en master sea solo codigo 100% funcional y limpio.
