@@ -139,11 +139,21 @@ En el caso en el que tengamos que solucionar alguna incidencia interna debido a 
  4. Por último, si el problema se ha solucionado con éxito se cerrará la Issue, escribiendo un comentario con la solución propuesta.
 
 # Propuesta de cambio
-Se va a explicar como realizar una propuesta de cambio. Primero vamos al repositorio "/decide-single-picacho" y obtenemos la URL, la cual utilizaremos para clonar con git clone en nuestro ordenador. Después se tendrán que modificar los archivos que dependen del dispositivo como el localSettings.
+Se va a explicar como realizar una propuesta de cambio, la cual podría ser la implementación de un algoritmo en postprocesado o una implementación que mejore la funcionalidad de decide. Primero vamos al repositorio "/decide-single-picacho" y obtenemos la URL, la cual utilizaremos para clonar con git clone en nuestro ordenador. Después se tendrán que modificar los archivos que dependen del dispositivo como el localSettings.
 Tras haber realizado lo anterior nos creamos una rama gracias a git branch y nos ponemos a dicha rama con git checkout. Cuando se haya cambiado de rama podemos empezar a modificar los archivos del repositorio para hacer el cambio deseado.
 
 Después de comprobar que el cambio realizado funciona correctamente y no da ningún problema, usamos el comando git commit, en el cual se explicará brevemente dicho cambio, y luego se usará git push para subirlo a la rama de nuestro repositorio.
 Cuando no haya ningún cambio más que hacer y pase todos los tests, es hora de usar el comando git merge a nuestra rama para unirlo con la rama principal de desarrollo "develop".
+
+# Gestión del código fuente
+
+En el apartado del código fuente se ha acordado entre todos los miembros del equipo tanto las funcionalidades que se van a implementar, como el formato que se va a utilizar a la hora de realizar un commit, para ello cada miembro del equipo se ha instalado una plantilla, la cual a la hora de ejecutar el comando git commit automáticamente le aparece la siguiente plantilla:
+
+(Tipo Commit) Cabecera
+----------------------
+Descripción
+
+Respecto a la gestión del código, hemos optado por la creación de dos ramas principales, "master" en la cual se suben los cambios realizados a lo largo de cada sprint funcionales y testeados listos para el despliegue y otra rama principal "develop" a la cual cada desarrollador con la ayuda y revisión del resto subirá sus cambios una vez se haya garantizado su correcto funcionamiento. En cuanto a la creación de ramas, una vez se le ha asignado una tarea a un miembro, se crea una nueva Issue de la forma descrita en el apartado gestión de incidencias, esa nueva Issue tiene un identificador único que será utilizado para describir el nombre de la rama que implementa esa tarea, de modo que si se crea una Issue para implementar el algoritmo ley simple (feature) con id #22, el nombre de la rama será feature/task-22. En esa rama el desarrollador irá realizando los cambios que el vea convenientes mediante git commit y git push, una vez ha comprobado que funciona correctamente los demás miembros del grupo revisan el trabajo realizado y posteriormente esa rama se mergea con develop con el fin de evitar subir código defectuoso a dicha rama. Las herramientas utilizadas para llevar a cabo la gestión del código fuente han sido GitKranken, Visual Studio Code y su propia terminal.
 
 # Conclusión y trabajo futuro
 ## Conclusiones
