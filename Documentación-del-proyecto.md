@@ -126,17 +126,40 @@ Por último ya podemos probar decide y lanzar los tests con los siguientes coman
 
 # Gestión de incidencias 
 
-Forma de gestionar incidencias internas
+Plantilla de la Issue
 
-En el caso en el que tengamos que solucionar alguna incidencia interna debido a un fallo de un integrante del equipo, se creará una Issue que se asignará al miembro o miembros relacionados con el error. El proceso a seguir será el siguiente:
+Toda creación de cada Issue deberá llevar los siguientes componentes:
 
- 1. Un miembro identifica un fallo en la aplicación, concretamente en el módulo de postprocesado:
-    - Ir a GitHub, a nuestro repositorio decide-single-picacho.
-    - Crear una Issue del siguiente modo: el titúlo será "Problema PostProcesado" seguido de un comentario en el que se quede claro en que parte del módulo se encuentra el error para que de este modo sea más fácil encontrarlo.
-    - En la descripción del mensaje se notificará el problema encontrado además de una posible solución en el que caso de que la persona que encontrase el error la tuviera.
- 2. El miembro o miembros asignados a resolver la Issue serán notificados mediante el grupo de discord, de todos modos verán la Issue en el repositorio del proyecto asignada a su persona con la información descrita anteriormente para solucionar el problema.
- 3. Una vez que ha sido solventado el problema se avisará al resto de miembros para que revisen la solución propuesta.
- 4. Por último, si el problema se ha solucionado con éxito se cerrará la Issue, escribiendo un comentario con la solución propuesta.
+Título: Definición de la tarea a realizar.
+Descripción: Describir de manera breve en que va a consistir la tarea que se va a llevar a cabo.
+Labels: Clasificar la Issue con las etiquetas que se han definido de acuerdo a la opinión de los miembros del equipo.
+
+Las etiquetas que se han definido para clasificar las distintas Issues del proyecto son las siguientes:
+
+Tipo de tarea:
+
+Enhacement: utilizada para desarrollar una nueva funcionalidad que mejore el desarrollo de decide.
+Bug: utilizada para corregir un fallo que haya surgido en el proyecto.
+Documentation: utilizada para desarrollar una tarea de documentación.
+
+Prioridad de la tarea:
+
+Se han establecido varios niveles de prioridad en función de la urgencia que conlleve la realización de la tarea.
+
+Incidencia prioridad 1: La tarea debe realizarse con la mayor brevedad posible.
+Incidencia prioridad 2: La tarea debe realizarse proximamente.
+Incidencia prioridad 3: La tarea debe realizarse en algún momento del proyecto.
+
+Estado de las Issues:
+
+Las Issues dependiendo del nivel de desarrollo en el que se encuentren pueden estar en varios estados:
+
+To do: Tarea pendiente de realizarse.
+In progress: Tarea que se encuentra en pleno desarrollo.
+In review: Tarea finalizada siendo revisada por los demás miembros.
+Done: Tarea finalizada.
+
+Todas las Issues se realizarán de forma interna debido a que es un proyecto single, las tareas serán asignadas a un miembro o más los cuales serán los responsables de su realización y notificación a los demás miembros del transcurso de la misma.
 
 # Propuesta de cambio
 Se va a explicar como realizar una propuesta de cambio, la cual podría ser la implementación de un algoritmo en postprocesado o una implementación que mejore la funcionalidad de decide. Primero vamos al repositorio "/decide-single-picacho" y obtenemos la URL, la cual utilizaremos para clonar con git clone en nuestro ordenador. Después se tendrán que modificar los archivos que dependen del dispositivo como el localSettings.
