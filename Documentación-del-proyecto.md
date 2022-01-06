@@ -67,7 +67,7 @@ El **módulo de postprocesado** está conectado al módulo de votación, de que 
 
 El proceso de desarrollo empieza por la definición de las tareas. Utilizábamos la herramienta de github.com en la pestaña _Projects_ para hacerlo. Dividiendo el trabajo en tareas, nos repartimos las tareas de desarrollo y de documentación para que cada uno tenga tareas de los dos tipos asignadas, tan sobre la documentacion que de programacion. Una vez las tareas repartidas, cada uno tenia que documentarse sobre su tarea, las tecnologias disponibles en Django para obtener el resultado deseado, y pensar a que otro compañero su tarea es relacionada. Por ejemplo, la tarea #1 de implementación de la ley d'Hondt está muy relacionada con la tarea #6 permitir la elección del método de postprocesado.
 
-Cada tarea es asignada a un dividida por el membre del equipo quien trabaja en el en tan sub tareas necesarias para tener un vista simple y preciso de las etapas que seguir para implementar, testar y desplieguar sus tareas. Trabajando con la herramienta Git, la organizacion del codigo se hice de antemanos del desarollo de las _features_ . En efecto, la rama master quedaba primeramente sin modificacion. Creabamos la rama develop desde master y las ramas relacionadas a cada tareas desde develop despues algunos ligeros commit de ajustes para permitir una base homogénéo a cada tarea. Las ramas especificas a las tareas se llaman _feature/task_NUMERODETAREA_ y en estes solo se desarollan modificaciones especificadas al _Issue_ relacionado. El desarollador hace commits y le _push_ hasta el remote de Git cuando proporciona resultados suficientes en local. Despues la rama se _merge_ en la rama develop cuando la _feature_ esta completa o en una rama que necesita el cambio echo para su propio desarollo, como por el ejemplo de las tareas #1 y #6 relacionado arriba. De la rama develop se hacen las pruebas y refactorizaciones potenciales y migraciones para que el codigo _mergado_ en master sea solo codigo 100% funcional y limpio.
+Cada tarea es asignada a un miembro del equipo quien trabaja en sus tareas necesarias para tener un vista simple y precisa de las etapas que seguir para implementar, testar y desplegar sus tareas. Trabajando con la herramienta Git, la organización del código se hizo mediante la creación de las _features_ . En efecto, la rama master quedaba primeramente sin modificación. Creábamos la rama develop desde master y las ramas relacionadas a cada tareas desde develop despues algunos ligeros commit de ajustes para permitir una base homogénéo a cada tarea. Las ramas especificas a las tareas se llaman _feature/task_NUMERODETAREA_ y en estes solo se desarollan modificaciones especificadas al _Issue_ relacionado. El desarollador hace commits y le _push_ hasta el remote de Git cuando proporciona resultados suficientes en local. Despues la rama se _merge_ en la rama develop cuando la _feature_ esta completa o en una rama que necesita el cambio echo para su propio desarollo, como por el ejemplo de las tareas #1 y #6 relacionado arriba. De la rama develop se hacen las pruebas y refactorizaciones potenciales y migraciones para que el codigo _mergado_ en master sea solo codigo 100% funcional y limpio.
 
 
 ## El ejemplo de la implementación de la ley D'Hondt
@@ -78,14 +78,12 @@ Por eso, primeramente tenía que planificar este dos tareas juntas, creando prim
 
 # Entorno de desarrollo
 
-El entorno de desarrollo de cada miembro del equipo es el mismo, primeramente trabajando en una partición de disco duro con el sistema operativo Ubuntu 20.04.3 LTS
-   Siguendo el [Tutorial de installación de Decide](https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide_21-22) disponible aquí, se instala todo el software requisito para poder ejecutar la applicacion decide.
+Para algunos el entorno de desarrollo escogido ha sido la instalación de ubuntu en un disco duro externo, otros han tomado la opción de trabajar en una partición de disco duro con el sistema operativo Ubuntu 20.04.3 LTS, siguendo el [Tutorial de installación de Decide](https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide_21-22) disponible aquí, se instala todo el software requisito para poder ejecutar la applicacion decide. El equipo utilizaba Visual Studio Code 1.61.2 como IDE y Git 2.25.1 como software de control de versiones.(Verificar) Se instalaba Python 3.8.8 
 
 (DESCRIBIR)
 
-   Una vez la aplicación funcional con todas las pruebas funcionando se puede instalar el software relacionado al propio desarrollo. El equipo utilizaba Visual Studio Code 1.61.2 como IDE y Git 2.25.1 como software de control de versiones.(Verificar) Se instalaba Python 3.8.8 
+   Una vez tenemos el sistema funcionando en el equipo de cada miembro pasamos a instalar los distintos componentes que necesita decide para poder ser ejecutado y probado. Estos componentes a instalar se encuentran en el archivo requeriments.txt, el cual se encuentra en la carpeta raíz de nuestro proyecto, dichos componentes son los siguientes:
 
-Siguen todas las versiones de los componentes necesarios a la ejecuccion del proyecto:
 * Django==2.0
 * pycryptodome==3.6.6
 * djangorestframework==3.7.7
@@ -98,7 +96,33 @@ Siguen todas las versiones de los componentes necesarios a la ejecuccion del pro
 * django-nose==1.4.6
 * jsonnet==0.12.1
 
-La lista de este componentes es escrita en el documento "requirements.txt" a la base del proyecto para que cada miembro del equipo utiliza las mismas versiones. Eso permite minimizar las errores relacionadas a versiones.
+En primer lugar para instalar estos componentes nos debemos crear un entorno virtual de python y posteriormente activarlo. Esto se realiza a través del comando: python3 -m env nombre_entorno
+
+Tras ejecutar el comando nos dirigimos a la raíz de nuestro proyecto y ejecutamos el comando pip install -r requirements.txt
+
+Una vez ejecutado se nos instalarán todos los componentes necesarios, una vez han terminado estos procedemos a instalar postgresSQL y crear el usuario decide para la base de datos "decide". Para crear el usuario  y la base de datos basta con utilizar estos comandos:
+
+sudo su - postgres
+
+psql -c "create user decide with password 'decide'"
+
+psql -c "create database decide owner decide"
+
+psql -c "ALTER USER decide CREATEDB"
+
+Una vez ejecutados los comandos descritos anteriormente nos desplazamos a al directorio "/decide" y ejecutamos el siguiente comando para las migraciones:
+
+./manage.py migrate
+
+Después utilizamos el siguiente para la creación de un superusuario, al utilizarlo nos pedirá un usuario y una contraseña que será de usu personal para cada miembro:
+
+./manage.py createsuperuser
+
+Por último ya podemos probar decide y lanzar los tests con los siguientes comandos: 
+
+./manage.py runserver
+
+./manage.py test
 
 # Gestión de incidencias 
 
