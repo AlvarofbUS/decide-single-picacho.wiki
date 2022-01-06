@@ -72,19 +72,19 @@ Para asignar las tareas a realizar y llevar un control de las mismas se ha utili
 A lo largo de la realización de la funcionalidad podría haber más tareas relacionadas como la solución de bug, pero estas son las prioritarias para su desempeño.
 Una vez creada la Issue en el tablero de Github cuyo estado siendo To Do, el miembro al que se le ha asignado la tarea es el responsable de decidir cuándo y como desarrollarla en función de las etiquetas de prioridad que tenga la Issue. Una vez que se dispone a empezar, lo primero que debe hacer es crear la rama correspondiente a esa tarea desde develop, esta es descrita según el id de la Issue, en el caso de que el id fuera #22 la rama en cuestión se denominaría feature/task-22 y posteriormente nos situaríamos en la rama recientemente creada, esto se realizaría gracias a los comandos:
 
-git branch feature/task-22 
-git checkout feature/task-22
+-       git branch feature/task-22 
+-       git checkout feature/task-22
 
 Una vez comience a trabajar en la tarea se desplazada a la columna  In progress, el desarrollador encargado de la tarea irá subiendo los cambios que vaya creyendo conveniente a su rama en local y posteriormente en remoto, esto se realiza mediante los comandos:
 
-Git commit 
-Git push
+-       Git commit 
+-       Git push
 
 Cuando comprueba que la funcionalidad implementada carece de fallos y funciona correctamente procede a notificar a los distintos miembros del grupo mediante los canales de comunicación whatsapp o discord del estado en el que se encuentra su tarea y a desplazar la Issue a la columna In review. Los demás miembros una vez han sido avisados revisan la tarea realizada por el compañero y una vez dan todos su consentimiento esta rama se mergea a develop con el fin de no subir código erróneo a una de las ramas principales, esto se realiza mediante los siguientes comandos:
 
-Git checkout develop 
-Git fetch
-Git merge feature/task-22
+-       Git checkout develop 
+-       Git fetch
+-       Git merge feature/task-22
 
 Posteriormente se solucionarían los conflictos en el caso de que los hubiera, se desplazaría la tarea a la columna Done y se cerraría la Issue. Con esto ya tendríamos implementado correctamente el algoritmo de la Ley d’hont en develop como esta tarea depende de otras como elegir este método de recuento y mostrar los resultados según el mismo se queda en develop hasta que es integrado con sus tareas dependientes, una vez que funciona en develop todo correcto se mergea el código 100 % limpio a master y será esta rama la que será desplegada. 
 
