@@ -67,8 +67,10 @@ El **módulo de postprocesado** está conectado al módulo de votación, de que 
 
 Para explicar la visión global del proceso de desarrollo vamos a poner como ejemplo como se ha implementado el algoritmo de recuento de votos el cual se encuentra en el módulo de postprocesado. El funcionamiento de este algoritmo se basa en repartir un número de escaños asignados a una votación por medio de la ley D’Hont.
 Para asignar las tareas a realizar y llevar un control de las mismas se ha utilizado Github. Gracias a esta herramienta definimos las tareas, las asignamos a los miembros correspondientes y sabemos en que estado se encuentran en todo momento. En el caso de la funcionalidad que estamos poniendo de ejemplo se crean dos tareas: 
+
 -	Implementar ley d’hont.
 -	Test ley d’hont.
+
 A lo largo de la realización de la funcionalidad podría haber más tareas relacionadas como la solución de bug, pero estas son las prioritarias para su desempeño.
 Una vez creada la Issue en el tablero de Github cuyo estado siendo To Do, el miembro al que se le ha asignado la tarea es el responsable de decidir cuándo y como desarrollarla en función de las etiquetas de prioridad que tenga la Issue. Una vez que se dispone a empezar, lo primero que debe hacer es crear la rama correspondiente a esa tarea desde develop, esta es descrita según el id de la Issue, en el caso de que el id fuera #22 la rama en cuestión se denominaría feature/task-22 y posteriormente nos situaríamos en la rama recientemente creada, esto se realizaría gracias a los comandos:
 
