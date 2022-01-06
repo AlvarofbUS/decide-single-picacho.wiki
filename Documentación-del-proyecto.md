@@ -189,11 +189,11 @@ Done: Tarea finalizada.
 Todas las Issues se realizarán de forma interna debido a que es un proyecto single, las tareas serán asignadas a un miembro o más los cuales serán los responsables de su realización y notificación a los demás miembros del transcurso de la misma.
 
 # Propuesta de cambio
-Se va a explicar como realizar una propuesta de cambio, la cual podría ser la implementación de un algoritmo en postprocesado o una implementación que mejore la funcionalidad de decide. Primero vamos al repositorio "/decide-single-picacho" y obtenemos la URL, la cual utilizaremos para clonar con git clone en nuestro ordenador. Después se tendrán que modificar los archivos que dependen del dispositivo como el localSettings.
-Tras haber realizado lo anterior nos creamos una rama gracias a git branch y nos ponemos a dicha rama con git checkout. Cuando se haya cambiado de rama podemos empezar a modificar los archivos del repositorio para hacer el cambio deseado.
+En este apartado se va a explicar como realizar una propuesta de cambio, la cual podría ser la implementación de un algoritmo en postprocesado, la implementación que mejore la funcionalidad de decide, etc.. Para relaizar una propuesta de cambio, primero vamos al repositorio "/decide-single-picacho" y obtenemos la URL, que utilizaremos para clonar con git clone en nuestro ordenador. Posteriormente se modificarán los archivos que dependen del dispositivo como el localSettings.
+Una vez realizado lo anterior nos creamos una rama utilizando git branch, la cual utilizaremos con git checkout. Despues cuando se haya cambiado de rama podemos empezar a modificar los archivos del repositorio para hacer el cambio deseado.
 
-Después de comprobar que el cambio realizado funciona correctamente y no da ningún problema, usamos el comando git commit, en el cual se explicará brevemente dicho cambio, y luego se usará git push para subirlo a la rama de nuestro repositorio.
-Cuando no haya ningún cambio más que hacer y pase todos los tests, es hora de usar el comando git merge a nuestra rama para unirlo con la rama principal de desarrollo "develop".
+A continuación, se comprueba que el cambio realizado funciona correctamente y no da ningún error, para lo cual usamos el comando git commit, en el cual se explicará brevemente dicho cambio, y luego se usará git push para subirlo a la rama de nuestro repositorio.
+Cuando no haya ningún cambio más que hacer y pase todos los tests, es hora de usar el comando git merge para así unir nuestra rama con la rama principal de desarrollo "develop".
 
 # Gestión del código fuente
 
@@ -211,9 +211,10 @@ Participar en un proyecto con un software y entorno totalmente nuevo y con tecno
 
 El principal problema que se ha presentado es la salida del grupo de 2 participantes lo cual hizo más duro el proyecto ya que se tuvieron que modificar las tareas para poder cuadrar las mejoras, lo cual supuso un esfuerzo mayor inesperado. Por tanto, nos hemos dado que se necesita una buena comunicación desde el inicio del proyecto para poder saber que las metas de todos coinciden y no dejarán el proyecto. 
 ## Mejoras propuestas a futuro
- * Implementación de una interfaz donde se pueda acceder a todas las funcionalidades del proyecto sin escribir ninguna URL.
- * Poder realizar votaciones de más de dos opciones, lo cual eliminaría un limite que permitiría más tipos de votaciones y más realistas.
- 
+ * Implementación de una interfaz donde se pueda acceder a todas las funcionalidades del proyecto sin escribir ninguna URL, lo que permitiría una navegación más facil por decide, consiguiendo una mejor experiencia para el usuraio.
+ * Implementación de un bot de telegram en el cual se puedan hacer votaciones utilizando los servicios de decide, esto permitiría un más facil acceso del publico a la aplcación web.
+ * Añadir más tipo de votaciones como la paridad lo cual ayudaría a dar un servicio más completo.
+ * Permitir la exportación de los resultados en diferentes formatos (.pdf, .doc, .xlsx, etc.).
 
 
 
