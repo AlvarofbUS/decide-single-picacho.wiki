@@ -41,12 +41,27 @@ Se han realizado 5 reuniones virtuales y el tiempo empleado en dichas reuniones 
 
 ## Reunión 16/12
 * Asistentes: Luis Chacón Romero, Valentin Excoffier, Álvaro Frías Balbuena, Manuel Antonio Romero Caro
-* Resumen: .
+* Resumen: Reunión para la organización de las tareas pendientes.
 * Conclusiones:
     *  Se ha reorganizado el trabajo considerando las dependencias de las tareas, la carga de trabajo e intentando que esta situación no afecte al proyecto. 
     *  Se han creado nuevas tareas y modificado anteriores para organizar mejor el trabajo con esta situación.
     *  Se han revisado las dependencias entre los aumentos propuestos, se han definido mejor estos y creado las tareas de GitHub correspondientes.
 
+## Reunión 28/12
+* Asistentes: Luis Chacón Romero, Valentin Excoffier, Álvaro Frías Balbuena, Manuel Antonio Romero Caro
+* Resumen: Reunión para la organización de los tests e implementaciones pendientes.
+* Conclusiones:
+    *  Se han comentado los test que va a realizar cada persona y su validez. 
+    *  Se han creado nuevas tareas y modificado anteriores para que se incluyan los nuevos tests propuestos.
+    *  Se ha propuesto una ultima reunión el 06/01 para la creación del video y últimos detalles.
  
+## Reunión 06/01
+* Asistentes: Luis Chacón Romero, Valentin Excoffier, Álvaro Frías Balbuena, Manuel Antonio Romero Caro
+* Resumen: Reunión para la creación del video de presentación y ultimos detalles.
+* Conclusiones:
+    *  Se ha realizado la presentación en video requerida de nuestro proyecto. 
+    *  Se han comentado problemas a solucionaar y se ha dado a conocer el estado de cada proyecto.
+    *  Se ha propuesto realizar la entrega en la noche para ultimar y comprobar los últimos detalles.
+
 
  
