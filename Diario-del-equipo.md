@@ -57,11 +57,11 @@ Se han realizado 7 reuniones virtuales y el tiempo empleado en dichas reuniones 
  
 ## Reunión 06/01
 * Asistentes: Luis Chacón Romero, Valentin Excoffier, Álvaro Frías Balbuena, Manuel Antonio Romero Caro
-* Resumen: Reunión para la creación del video de presentación y ultimos detalles.
+* Resumen: Reunión para la creación del video de presentación y últimos detalles.
 * Conclusiones:
     *  Se ha realizado la presentación en video requerida de nuestro proyecto. 
-    *  Se han comentado problemas a solucionaar y se ha dado a conocer el estado de cada proyecto.
-    *  Se ha propuesto realizar la entrega en la noche para ultimar y comprobar los últimos detalles.
+    *  Se han comentado problemas a solucionar y se ha dado a conocer el estado de cada proyecto.
+    *  Se ha propuesto realizar la entrega en la noche del domingo para ultimar y comprobar los últimos detalles.
 
 
  
