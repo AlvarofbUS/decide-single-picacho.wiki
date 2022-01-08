@@ -9,7 +9,7 @@
 * Álvaro Frías Balbuena
 * Manuel Antonio Romero Caro
 # Resumen de total de reuniones empleadas en el equipo
-Se han realizado 5 reuniones virtuales y el tiempo empleado en dichas reuniones ha sido de 7 horas
+Se han realizado 7 reuniones virtuales y el tiempo empleado en dichas reuniones ha sido de 10 horas
 # Actas de las reuniones
 ## Reunión 01/11
 * Asistentes: Luis Chacón Romero, Valentin Excoffier, Álvaro Frías Balbuena, Manuel Antonio Romero Caro, Miguel Emmanuel Saavedra Gómez
