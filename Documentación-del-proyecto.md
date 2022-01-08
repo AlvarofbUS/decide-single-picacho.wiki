@@ -215,7 +215,7 @@ Durante los trabajos de implementación de estas nuevas funcionalidades, uno de 
 
 Asimismo, se han desarrollado reuniones para poner en común los avances de las diferentes ramas de trabajo y discutir las dependencias entre estas. Una vez terminadas las funcionales, se ha procedido a hacer el testeo correspondiente de cada funcionalidad.
 
-A lo largo de todo el proyecto, se han encontrado con una dificultad común; el uso de unas tecnologías y entorno no utilizado por los miembros del equipo con anterioridad como son, Django y Docker. Además, de ser un proyecto ya realizado que tuvimos que entender y aprender cómo modificarlo correctamente.
+A lo largo de todo el proyecto, se ha encontrado con una dificultad común; el uso de unas tecnologías y entorno no utilizado por los miembros del equipo con anterioridad, como son: Django y Docker. Además de ser un proyecto ya realizado que tuvimos que entender y aprender cómo modificarlo correctamente.
 ## Mejoras propuestas a futuro
  * Implementación de una interfaz donde se pueda acceder a todas las funcionalidades del proyecto sin escribir ninguna URL, lo que permitiría una navegación más facil por decide, consiguiendo una mejor experiencia para el usuraio.
  * Implementación de un bot de telegram en el cual se puedan hacer votaciones utilizando los servicios de decide, esto permitiría un más facil acceso del publico a la aplcación web.
