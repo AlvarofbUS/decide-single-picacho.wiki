@@ -1,5 +1,5 @@
 # **Decide-single-picacho**
-* Grupo 2
+* Grupo 3
 * Curso escolar: 2021/2022
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo:
