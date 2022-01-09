@@ -158,41 +158,36 @@ Por último ya podemos probar decide y lanzar los tests con los siguientes coman
 
 # Gestión de incidencias 
 
-Plantilla de la Issue
+Para llevar la gestión de incidencias de nuestro proyecto, primero que todo hemos creado un tablero Kanban dentro de la pestaña "Projects" de nuestro repositorio en GitHub. Dentro del tablero, hemos creado cuatro estados por los que irán pasando las diferentes incidencias o tareas del proyecto: To Do, In Progress, In Review y Done.
 
-Toda creación de cada Issue deberá llevar los siguientes componentes:
+* **To Do**: Es el primer estado por el que pasa una issue. Aquí crearemos las issues siguiendo una plantilla para que todas sean homogéneas y llevar un control. La plantilla es la siguiente: 
 
-Título: Definición de la tarea a realizar.
-Descripción: Describir de manera breve en que va a consistir la tarea que se va a llevar a cabo.
-Labels: Clasificar la Issue con las etiquetas que se han definido de acuerdo a la opinión de los miembros del equipo.
-
-Las etiquetas que se han definido para clasificar las distintas Issues del proyecto son las siguientes:
-
-Tipo de tarea:
+1. Título: Definición de la tarea de manera resumida para que, a simple vista, sepamos sobre que trata la issue.
+2. Descripción: Describe el motivo de la creación de la issue y lo que se pretende hacer o solucionar.
+3. Asignación: Se coloca el miembro o miembros de del equipo que se van a encargar de trabajar en la issue.
+4. Labels: Clasificar la Issue con las etiquetas que se han definido de acuerdo a la opinión de los miembros del equipo. Las labels (etiquetas) que se pueden usar según lo hemos definido son las siguientes:
 
 Enhacement: utilizada para desarrollar una nueva funcionalidad que mejore el desarrollo de decide.
-Bug: utilizada para corregir un fallo que haya surgido en el proyecto.
+
 Test: utilizada para desarrollar los tests de una funcionalidad o parte del código para aumentar la cobertura.
+
 Documentation: utilizada para desarrollar una tarea de documentación.
 
-Prioridad de la tarea:
-
-Se han establecido varios niveles de prioridad en función de la urgencia que conlleve la realización de la tarea.
+Bug: utilizada para corregir un fallo que haya surgido en el proyecto. Las denominadas con esta etiqueta deben de llevar además otra etiqueta que designe la prioridad de la issue. Son las siguientes:
 
 Incidencia prioridad 1: La tarea debe realizarse con la mayor brevedad posible.
+
 Incidencia prioridad 2: La tarea debe realizarse próximamente.
+
 Incidencia prioridad 3: La tarea debe realizarse en algún momento del proyecto.
 
-Estado de las Issues:
+5. Milestone: el fin de un milestone es tener agrupadas todas las tareas dentro de un periodo de tiempo definido e importante para el proyecto. En nuestro caso, hemos creado 2 milestone durante el desarrollo del proyecto: M2 y M3.
 
-Las Issues dependiendo del nivel de desarrollo en el que se encuentren pueden estar en varios estados:
+* **In Progress**: Las issues que se encuentran en este estado designan que actualmente el miembro asignada a ella está trabajando en ella y se encuentra en desarrollo.
 
-To do: Tarea pendiente de realizarse.
-In progress: Tarea que se encuentra en pleno desarrollo.
-In review: Tarea finalizada siendo revisada por los demás miembros.
-Done: Tarea finalizada.
+* **In Review**: Las issues que se encuentran dentro de esta nota están en estado pendiente de revisión por los demás compañeros que no están encargadas de realizar la issue es decir, el miembro que ha realizado la issue la ha establecido como terminada pero antes debe de pasar por unas revisiones por parte de los compañeros para dar el visto bueno y poder pasarla a terminada definitivamente.
 
-Todas las Issues se realizarán de forma interna debido a que es un proyecto single, las tareas serán asignadas a un miembro o más los cuales serán los responsables de su realización y notificación a los demás miembros del transcurso de la misma.
+* **Done**: Todas las issues que se encuentra en Done significan que ya han sido evaluadas por los demás compañeros y todos han verificado que no hay ningún problema y todo está Ok. Una vez estén aquí las issues, la rama en la que se ha realizado en el caso de que haya sido necesario, estaría preparada para ser mergeada en nuestra rama develop del proyecto incluyéndose así a la rama de integración de las nuevas funcionalidades del proyecto.
 
 # Gestión del código fuente
 
