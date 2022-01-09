@@ -194,13 +194,6 @@ Done: Tarea finalizada.
 
 Todas las Issues se realizarán de forma interna debido a que es un proyecto single, las tareas serán asignadas a un miembro o más los cuales serán los responsables de su realización y notificación a los demás miembros del transcurso de la misma.
 
-# Propuesta de cambio
-En este apartado se va a explicar como realizar una propuesta de cambio, la cual podría ser la implementación de un algoritmo en postprocesado, la implementación que mejore la funcionalidad de decide, etc.. Para relaizar una propuesta de cambio, primero vamos al repositorio "/decide-single-picacho" y obtenemos la URL, que utilizaremos para clonar con git clone en nuestro ordenador. Posteriormente se modificarán los archivos que dependen del dispositivo como el localSettings.
-Una vez realizado lo anterior nos creamos una rama utilizando git branch, la cual utilizaremos con git checkout. Despues cuando se haya cambiado de rama podemos empezar a modificar los archivos del repositorio para hacer el cambio deseado.
-
-A continuación, se comprueba que el cambio realizado funciona correctamente y no da ningún error, para lo cual usamos el comando git commit, en el cual se explicará brevemente dicho cambio, y luego se usará git push para subirlo a la rama de nuestro repositorio.
-Cuando no haya ningún cambio más que hacer y pase todos los tests, es hora de usar el comando git merge para así unir nuestra rama con la rama principal de desarrollo "develop".
-
 # Gestión del código fuente
 
 En el apartado del código fuente se ha acordado entre todos los miembros del equipo tanto las funcionalidades que se van a implementar, como el formato que se va a utilizar a la hora de realizar un commit, para ello cada miembro del equipo se ha instalado una plantilla, la cual a la hora de ejecutar el comando git commit automáticamente le aparece la siguiente plantilla:
@@ -210,6 +203,15 @@ En el apartado del código fuente se ha acordado entre todos los miembros del eq
 Descripción
 
 Respecto a la gestión del código, hemos optado por la creación de dos ramas principales, "master" en la cual se suben los cambios realizados a lo largo de cada sprint funcionales y testeados listos para el despliegue y otra rama principal "develop" a la cual cada desarrollador con la ayuda y revisión del resto subirá sus cambios una vez se haya garantizado su correcto funcionamiento. En cuanto a la creación de ramas, una vez se le ha asignado una tarea a un miembro, se crea una nueva Issue de la forma descrita en el apartado gestión de incidencias, esa nueva Issue tiene un identificador único que será utilizado para describir el nombre de la rama que implementa esa tarea, de modo que si se crea una Issue para implementar el algoritmo ley simple (feature) con id #22, el nombre de la rama será feature/task-22. En esa rama el desarrollador irá realizando los cambios que el vea convenientes mediante git commit y git push, una vez ha comprobado que funciona correctamente los demás miembros del grupo revisan el trabajo realizado y posteriormente esa rama se mergea con develop con el fin de evitar subir código defectuoso a dicha rama. Las herramientas utilizadas para llevar a cabo la gestión del código fuente han sido GitKraken, Visual Studio Code y su propia terminal.
+
+
+
+# Propuesta de cambio
+En este apartado se va a explicar como realizar una propuesta de cambio, la cual podría ser la implementación de un algoritmo en postprocesado, la implementación que mejore la funcionalidad de decide, etc.. Para relaizar una propuesta de cambio, primero vamos al repositorio "/decide-single-picacho" y obtenemos la URL, que utilizaremos para clonar con git clone en nuestro ordenador. Posteriormente se modificarán los archivos que dependen del dispositivo como el localSettings.
+Una vez realizado lo anterior nos creamos una rama utilizando git branch, la cual utilizaremos con git checkout. Despues cuando se haya cambiado de rama podemos empezar a modificar los archivos del repositorio para hacer el cambio deseado.
+
+A continuación, se comprueba que el cambio realizado funciona correctamente y no da ningún error, para lo cual usamos el comando git commit, en el cual se explicará brevemente dicho cambio, y luego se usará git push para subirlo a la rama de nuestro repositorio.
+Cuando no haya ningún cambio más que hacer y pase todos los tests, es hora de usar el comando git merge para así unir nuestra rama con la rama principal de desarrollo "develop".
 
 # Conclusión y trabajos futuros
 ## Conclusiones
