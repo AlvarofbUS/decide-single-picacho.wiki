@@ -200,10 +200,29 @@ Descripción
 Respecto a la gestión del código, hemos optado por la creación de dos ramas principales, "master" en la cual se suben los cambios realizados a lo largo de cada sprint funcionales y testeados listos para el despliegue y otra rama principal "develop" a la cual cada desarrollador con la ayuda y revisión del resto subirá sus cambios una vez se haya garantizado su correcto funcionamiento. En cuanto a la creación de ramas, una vez se le ha asignado una tarea a un miembro, se crea una nueva Issue de la forma descrita en el apartado gestión de incidencias, esa nueva Issue tiene un identificador único que será utilizado para describir el nombre de la rama que implementa esa tarea, de modo que si se crea una Issue para implementar el algoritmo ley simple (feature) con id #22, el nombre de la rama será feature/task-22. En esa rama el desarrollador irá realizando los cambios que el vea convenientes mediante git commit y git push, una vez ha comprobado que funciona correctamente los demás miembros del grupo revisan el trabajo realizado y posteriormente esa rama se mergea con develop con el fin de evitar subir código defectuoso a dicha rama. Las herramientas utilizadas para llevar a cabo la gestión del código fuente han sido GitKraken, Visual Studio Code y su propia terminal.
 
 
+# Integración Continua
+
+La integración continua tiene el objetivo principal de comprobar el funcionamiento de nuestra aplicación desarrollada haciendo uso de distintas herramientas para la validación. Las herramientas usadas son las siguientes:
+
+* **Github:** usada para llevar el control de versiones del proyecto.
+
+* **Travis:** herramienta de integración continua para comprobar el funcionamiento de la aplicación. Comprueba que los tests realizados en la aplicación funcionan correctamente.
+
+* **Codacy:** herramienta que revisa la cobertura del código y nos da información sobre la calidad del código.
+
+* **Github Actions:** creación de un archivo django.yml dentro del directorio .django/workflows ubicado en el proyecto en el que se coloca una seria de instrucciones para hacer un build, es decir, comprueba que como en Travis que todos los tests realizados en el proyecto funcionan correctamente.
+
+A continuación explicaremos con más detalle cada una de las herramientas y su utilidad en el proyecto.
+
+## Travis
+
+Para la implementación y sincronización con Travis, hay que tener creado y subidos a GitHub unos archivos. Estos archivos indican a Travis los pasos a seguir para comprobar el funcionamiento de nuestros sistema. Los diferentes pasos a seguir se ubican dentro del fichero .travis.yml. Este archivo está ubicado: [.travis.yml](https://github.com/AlvarofbUS/decide-single-picacho/blob/master/.travis.yml)
+
+En él, se definen varios parámetros como **language** que define el tipo de lenguaje que va a usar el proyecto como su versión, que se muestra en el parámetro **python**. También se muestra el tipo de entorno, en el parámetro **env**, que en nuestro caso es Django. Podemos ver también la base de datos que estamos usando, en nuestro caso postgres, además de ciertos parámetros como su versión o el puerto. Para terminar todo el tema de configuración antes de realizar el tema de la instalación, 
 
 # Propuesta de cambio
-En este apartado se va a explicar como realizar una propuesta de cambio, la cual podría ser la implementación de un algoritmo en postprocesado, la implementación que mejore la funcionalidad de decide, etc.. Para relaizar una propuesta de cambio, primero vamos al repositorio "/decide-single-picacho" y obtenemos la URL, que utilizaremos para clonar con git clone en nuestro ordenador. Posteriormente se modificarán los archivos que dependen del dispositivo como el localSettings.
-Una vez realizado lo anterior nos creamos una rama utilizando git branch, la cual utilizaremos con git checkout. Despues cuando se haya cambiado de rama podemos empezar a modificar los archivos del repositorio para hacer el cambio deseado.
+En este apartado se va a explicar como realizar una propuesta de cambio, la cual podría ser la implementación de un algoritmo en postprocesado, la implementación que mejore la funcionalidad de decide, etc.. Para realizar una propuesta de cambio, primero vamos al repositorio "/decide-single-picacho" y obtenemos la URL, que utilizaremos para clonar con git clone en nuestro ordenador. Posteriormente se modificarán los archivos que dependen del dispositivo como el local_settings.py
+Una vez realizado lo anterior nos creamos una rama utilizando git branch, la cual utilizaremos con git checkout. Después cuando se haya cambiado de rama podemos empezar a modificar los archivos del repositorio para hacer el cambio deseado.
 
 A continuación, se comprueba que el cambio realizado funciona correctamente y no da ningún error, para lo cual usamos el comando git commit, en el cual se explicará brevemente dicho cambio, y luego se usará git push para subirlo a la rama de nuestro repositorio.
 Cuando no haya ningún cambio más que hacer y pase todos los tests, es hora de usar el comando git merge para así unir nuestra rama con la rama principal de desarrollo "develop".
