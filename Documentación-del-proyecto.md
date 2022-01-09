@@ -218,7 +218,15 @@ A continuación explicaremos con más detalle cada una de las herramientas y su 
 
 Para la implementación y sincronización con Travis, hay que tener creado y subidos a GitHub unos archivos. Estos archivos indican a Travis los pasos a seguir para comprobar el funcionamiento de nuestros sistema. Los diferentes pasos a seguir se ubican dentro del fichero .travis.yml. Este archivo está ubicado: [.travis.yml](https://github.com/AlvarofbUS/decide-single-picacho/blob/master/.travis.yml)
 
-En él, se definen varios parámetros como **language** que define el tipo de lenguaje que va a usar el proyecto como su versión, que se muestra en el parámetro **python**. También se muestra el tipo de entorno, en el parámetro **env**, que en nuestro caso es Django. Podemos ver también la base de datos que estamos usando, en nuestro caso postgres, además de ciertos parámetros como su versión o el puerto. Para terminar todo el tema de configuración antes de realizar el tema de la instalación, 
+En él, se definen varios parámetros como **language** que define el tipo de lenguaje que va a usar el proyecto como su versión, que se muestra en el parámetro **python**. También se muestra el tipo de entorno, en el parámetro **env**, que en nuestro caso es Django. Podemos ver también la base de datos que estamos usando, en nuestro caso postgres, además de ciertos parámetros como su versión o el puerto. Para terminar todo el tema de configuración antes de realizar el tema de la instalación instalaremos las dependencias definidas en el archivo requirements.txt y la de codacy.
+
+Para Codacy será necesario agregar un parámetro definido como **CODACY_PROJECT_TOKEN** en las variables de entorno de Travis y también la añadiremos dentro de los secrets de nuestro repositorio de GitHub. Esto hará que a la hora de ejecutar los comandos sea posible hacerlo. Antes de que se lancen los tests, primero debemos de configurar el archivos travis_local_settings.py, crear usuario y la base de datos. Después de esto, se ejecuta un comando para ver si la aplicación pasa los tests creados en el proyecto. 
+
+Todo esto que hemos hecho anteriormente, podemos ver si ha ido todo correctamente o no dentro de la siguiente página [Travis](https://app.travis-ci.com/github/AlvarofbUS/decide-single-picacho) donde la ejecución en Travis mostrará un **Passed** o **Failed** dependiendo de si todo lo ejecutado anteriormente ha funcionado o ha habido algún error y, en este último caso, muestra en que parte de las acciones definidas ha fallado.
+
+
+
+
 
 # Propuesta de cambio
 En este apartado se va a explicar como realizar una propuesta de cambio, la cual podría ser la implementación de un algoritmo en postprocesado, la implementación que mejore la funcionalidad de decide, etc.. Para realizar una propuesta de cambio, primero vamos al repositorio "/decide-single-picacho" y obtenemos la URL, que utilizaremos para clonar con git clone en nuestro ordenador. Posteriormente se modificarán los archivos que dependen del dispositivo como el local_settings.py
