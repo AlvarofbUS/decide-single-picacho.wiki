@@ -96,18 +96,9 @@ El proceso de desarrollo empieza por la definición de las tareas. Utilizábamos
 
 Cada tarea es asignada a un miembro del equipo quien trabaja en sus tareas necesarias para tener un vista simple y precisa de las etapas que seguir para implementar, testar y desplegar sus tareas. Trabajando con la herramienta Git, la organización del código se hizo mediante la creación de las _features_ . En efecto, la rama master quedaba primeramente sin modificación. Creábamos la rama develop desde master y las ramas relacionadas a cada tareas desde develop despues algunos ligeros commit de ajustes para permitir una base homogéneo a cada tarea. Las ramas especificas a las tareas se llaman _feature/task_NUMERODETAREA_ y en este solo se desarrollan modificaciones especificadas al _Issue_ relacionado. El desarollador hace commits y el _push_ hasta el remote de Git cuando proporciona resultados suficientes en local. Después la rama se _merge_ en la rama develop cuando la _feature_ esta completa o en una rama que necesita el cambio echo para su propio desarollo, como por el ejemplo de las tareas #1 y #6 relacionado arriba. De la rama develop se hacen las pruebas y refactorizaciones potenciales y migraciones para que el código _mergado_ en master sea solo código 100% funcional y limpio.
 
-
-## El ejemplo de la implementación de la ley D'Hondt
-La implementación de la Ley D'Hondt(tarea #1), que consiste en añadir una opción de postprocesado de los votes necesitaba por cierto la programación del algoritmo de postprocesado pero diversificando el grupo de posibilidades de postprocesado tenía que juntar su implementación con la implementación de la tarea #6 que consiste en añadir la posibilidad de elegir el tipo de postprocesado. De hecho, con una segunda posibilidad de postprocesado, el usuario que cree una votación tendría que tener una manera de seleccionar la Ley D'Hondt.
-
-Por eso, primeramente tenía que planificar este dos tareas juntas, creando primeramente la tarea #6, añadiendo un campo postprocesado en la creación y modificación de una votación y creando una lista desplegable para elegir la solución deseada.
-
-
 # Entorno de desarrollo
 
-Para algunos el entorno de desarrollo escogido ha sido la instalación de Ubuntu en un disco duro externo, otros han tomado la opción de trabajar en una partición de disco duro con el sistema operativo Ubuntu 20.04.3 LTS, siguiendo el [Tutorial de installación de Decide](https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide_21-22) disponible aquí, se instala todo el software requisito para poder ejecutar la aplicación decide. El equipo utilizaba Visual Studio Code 1.61.2 como IDE y Git 2.25.1 como software de control de versiones.(Verificar) Se instalaba Python 3.8.8 
-
-(DESCRIBIR)
+Para algunos el entorno de desarrollo escogido ha sido la instalación de Ubuntu en un disco duro externo, otros han tomado la opción de trabajar en una partición de disco duro con el sistema operativo Ubuntu 20.04.3 LTS, siguiendo el [Tutorial de installación de Decide](https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide_21-22) disponible aquí, se instala todo el software requisito para poder ejecutar la aplicación decide. El equipo utilizaba Visual Studio Code 1.61.2 como IDE y Git 2.25.1 como software de control de versiones.
 
    Una vez tenemos el sistema funcionando en el equipo de cada miembro pasamos a instalar los distintos componentes que necesita decide para poder ser ejecutado y probado. Estos componentes a instalar se encuentran en el archivo requeriments.txt, el cual se encuentra en la carpeta raíz de nuestro proyecto, dichos componentes son los siguientes:
 
@@ -134,27 +125,27 @@ Tras ejecutar el comando nos dirigimos a la raíz de nuestro proyecto y ejecutam
 
 Una vez ejecutado se nos instalarán todos los componentes necesarios, una vez han terminado estos procedemos a instalar postgresSQL y crear el usuario decide para la base de datos "decide". Para crear el usuario  y la base de datos basta con utilizar estos comandos:
 
-sudo su - postgres
+`sudo su - postgres`
 
-psql -c "create user decide with password 'decide'"
+`psql -c "create user decide with password 'decide'"`
 
-psql -c "create database decide owner decide"
+`psql -c "create database decide owner decide"`
 
-psql -c "ALTER USER decide CREATEDB"
+`psql -c "ALTER USER decide CREATEDB"`
 
 Una vez ejecutados los comandos descritos anteriormente nos desplazamos a al directorio "/decide" y ejecutamos el siguiente comando para las migraciones:
 
-./manage.py migrate
+`./manage.py migrate`
 
 Después utilizamos el siguiente para la creación de un superusuario, al utilizarlo nos pedirá un usuario y una contraseña que será de usu personal para cada miembro:
 
-./manage.py createsuperuser
+`./manage.py createsuperuser`
 
 Por último ya podemos probar decide y lanzar los tests con los siguientes comandos: 
 
-./manage.py runserver
+`./manage.py runserver`
 
-./manage.py test
+`./manage.py test`
 
 # Gestión de incidencias 
 
