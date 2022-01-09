@@ -204,8 +204,6 @@ Respecto a la gestión del código, hemos optado por la creación de dos ramas p
 
 La integración continua tiene el objetivo principal de comprobar el funcionamiento de nuestra aplicación desarrollada haciendo uso de distintas herramientas para la validación. Las herramientas usadas son las siguientes:
 
-* **Github:** usada para llevar el control de versiones del proyecto.
-
 * **Travis:** herramienta de integración continua para comprobar el funcionamiento de la aplicación. Comprueba que los tests realizados en la aplicación funcionan correctamente.
 
 * **Codacy:** herramienta que revisa la cobertura del código y nos da información sobre la calidad del código.
@@ -224,6 +222,11 @@ Para Codacy será necesario agregar un parámetro definido como **CODACY_PROJECT
 
 Todo esto que hemos hecho anteriormente, podemos ver si ha ido todo correctamente o no dentro de la siguiente página [Travis](https://app.travis-ci.com/github/AlvarofbUS/decide-single-picacho) donde la ejecución en Travis mostrará un **Passed** o **Failed** dependiendo de si todo lo ejecutado anteriormente ha funcionado o ha habido algún error y, en este último caso, muestra en que parte de las acciones definidas ha fallado.
 
+## Codacy
+
+El fin de usar esta herramienta es tener en todo momento el control del código fuente. Esta aplicación nos va varios datos útiles, como que code smells posee nuestro código, que corrigiéndolos, tendremos un código mucho más limpio, como la cobertura de nuestros tests, que nos dará una información muy útil para saber que ficheros (modelos, views, etc) debemos de seguir creando tests para poder mejorar nuestra cobertura de nuestro proyecto. Además, podemos ver problemas, complejidad, duplicidad, etc.
+
+Codacy se ejecuta cuando se realiza la construcción de Travis, llegando el reporte de cobertura de pruebas a Codacy cuando finaliza el build de Travis. Además, también se activa cuando realizamos un pull-request o merge en cualquier rama del repositorio del código.
 
 
 
