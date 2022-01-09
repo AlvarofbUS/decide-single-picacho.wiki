@@ -229,6 +229,14 @@ El fin de usar esta herramienta es tener en todo momento el control del código 
 Codacy se ejecuta cuando se realiza la construcción de Travis, llegando el reporte de cobertura de pruebas a Codacy cuando finaliza el build de Travis. Además, también se activa cuando realizamos un pull-request o merge en cualquier rama del repositorio del código.
 
 
+## GitHub Actions
+
+Para acceder a GitHub Actions accedemos desde la pestaña de Actions de nuestro repositorio. En esta pestaña podemos ver si nuestro build o deploy configurados en el archivo [django.yml](https://github.com/AlvarofbUS/decide-single-picacho/blob/master/.github/workflows/django.yml) se han ejecutado correctamente. En este archivo hemos definido un build y un deploy (sólo en el caso de que la rama sea master que realizaría un despliegue en caso de que el build haya sido correcto) y en este caso, lo que nos interesa es la parte de build. Este build hará la misma función que hace Travis explicado anteriormente, comprobar que los tests hechos en el proyecto funcionan correctamente.
+
+En este fichero hemos definido varios pasos, como el con que acción se activaría, que podemos verlo en el parámetro **on** y que hemos colocado que se active en el caso de que hagamos un push en las ramas. Además, hemos definido que versión de ubuntu usa y que versiones de python usaremos. En nuestro caso, hemos definido la versión 3.5 y 3.8 de Python que se ejecutarán paralelamente. Tras esto, hemos definido un servicio postgres junto con su usuario, contraseña del usuario, nombre de la base de datos y un puerto. 
+
+Seguido de esto, hemos definido una serie de pasos como instalar dependencias (línea 31 para psycopg2, línea 34-36), acceder a la carpeta decide para hacer las migraciones y tras esto, realizar un comando para la ejecución de test y poder ver su cobertura de código (línea 40). Tras esto, manda el reporte a Codacy dando por finalizado el build. Si todo ha sido correcto veremos un Success una ver terminado el proceso y, en caso contrario, veremos en que parte de los pasos de nuestros build ha fallado junto con un Failed. 
+
 
 
 # Propuesta de cambio
