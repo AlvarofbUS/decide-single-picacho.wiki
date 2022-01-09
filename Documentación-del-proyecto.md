@@ -6,7 +6,7 @@
 * [Frías Balbuena, Álvaro](https://github.com/AlvarofbUS)
 * [Chacón Romero, Luís](https://github.com/luicharom10)
 * [Excoffier, Valentin](https://github.com/Balouze)
-* [Romero Caro, Manuel Antonio](https://github.com/manromcar2)
+* [Romero Caro, Manuel Antonio](https://github.com/manromcar2) - **No se presenta al M3**
 ## Enlaces de interés
 * [Repositorio del código](https://github.com/AlvarofbUS/decide-single-picacho)
 
