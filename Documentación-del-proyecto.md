@@ -25,12 +25,12 @@ Los **cambios propuestos** son: implementar en el módulo de votaciones la posib
 
 Por último, procederemos a exponer el número de horas invertidas por el equipo en cuando al desarrollo de los incrementos realizados sobre el proyecto decide. Además, se mostrará visualmente el número de commits, test y el incremento que ha realizado cada uno de los integrantes.
 
-|Miembros del equipo	     | Commit |  Test  |           Incremento                | Horas invertidas
-| --                         |  --    |  --    |               --                    |      --
-|Frías Balbuena, Alvaro      |   x    |   x    |   Listado de votaciones en cabina   |       x
-|Chacón Romero, Luís         |   x    |   x    |        Ley D'Hondt             |       x
-|Excoffier, Valentin         |   x    |   x    |Traducción al francés y modificación en votación para elegir regla de postprocesado|    x
-|Romero Caro, Manuel Antonio |   x    |   x    |   Mostrar de manera visual los votos efectuados    |     x
+|Miembros del equipo	     | Commit | Líneas Añadidas | Líneas Borradas|  Test  |           Incremento                | Horas invertidas
+| --                         |  --    |  --    |  --    |  --    |               --                    |      --
+|Frías Balbuena, Alvaro      |   x    |   x    |   x    |   x    |   Listado de votaciones en cabina   |       x
+|Chacón Romero, Luís         |   x    |   x    |   x    |   x    |        Ley D'Hondt             |       x
+|Excoffier, Valentin         |   x    |   x    |   x    |   x    |Traducción al francés y modificación en votación para elegir regla de postprocesado|    x
+|Romero Caro, Manuel Antonio |   x    |   x    |   x    |   x    |   Mostrar de manera visual los votos efectuados    |     x
 
 # Descripción del sistema
 El sistema decide, sobre el cual se trabaja en este proyecto es un sistema de voto que implementa un sistema básico para llevar a cabo votaciones electrónicas de una manera más barata y más accesible para todo tipo de personas que vayan a realizar cualquier votación, ya sean personas con discapacidad, movilidad reducida o simplemente personas que quieran acceder a una votación de manera telemática en estos tiempos de pandemia.
