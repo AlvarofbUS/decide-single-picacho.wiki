@@ -61,15 +61,15 @@ El **módulo de postprocesado** está conectado al módulo de votación, de que 
  El **módulo de visualización** es un frontend en el que se muestran los resultados finales de la votación para poder visualizar de manera sencilla los votos realizados por los diferentes usuarios implicados en la votación.
 
 ## Los cambios propuestos son:
-* En el **módulo de votación**, a la hora de la creación de esta, permitiremos incluir la posibilidad de elegir que tipo de postprocesado quiere el creador de la votación que se efectúe. En especial, será incluida como nueva forma de postprocesado la "Ley D'Hondt" que se encarga de hacer una asignación de escaños a los candidatos de las options siguiendo Leyey de D'Hondt. Es decir, reparte los escaños entre los candidatos según su orden en la lista y alternando entre hombres y mujeres. Esta nueva regla será creada en el **módulo de postprocesado** donde se tendrá que implementar diferentes métodos para primero, saber cuál es el tipo elegido por el creador de la votación, luego si ha sido esta regla elegida, crear un método para efectuar el conteo de los votos aplicando esta regla y, tras esto, hacer que estos resultados sean mandados al módulo de votación. En el **módulo de visualizer**, mostraremos de manera sencilla estos resultados para que el creador de la votación puede ver de manera visual como ha acabado la votación y pueda tratar este resultado de la manera que él vea conveniente. Otro de los problemas que hemos encontrado, es que un usuario sólo puede acceder a su votación ofreciéndole una url en específico para una votación pero no tiene la posibilidad de visualizar todas las votaciones en las que se le permite votar si no que deben de ofrecerle una url por cada votación. Por ello, en el **módulo de cabina**, implementaremos un paso entre el logueo para la identificación y el acceder a la votación específica para votar. Entre estos pasos, accediendo a una url genérica, podrá visualizar un listado de todas las votaciones a la que puede acceder facilitando esta acción tanto a los usuarios como a las personas que crean las votaciones dado que así no debe de ofrecer una url a cada usuario pudiendo ser alguno de ellos olvidados. Ahora, el usuario podrá acceder a esta url y ver en cada momento si tiene alguna votación pendiente de votar y un listado completo de todas las votaciones. 
+* En el **módulo de votación**, a la hora de la creación de esta, permitiremos incluir la posibilidad de elegir que tipo de postprocesado quiere el creador de la votación que se efectúe. En especial, será incluida como nueva forma de postprocesado la "Ley D'Hondt" que se encarga de hacer una asignación de escaños a los candidatos de las options siguiendo Ley de D'Hondt. Es decir, reparte los escaños entre los candidatos según su orden en la lista y alternando entre hombres y mujeres. Esta nueva regla será creada en el **módulo de postprocesado** donde se tendrá que implementar diferentes métodos para primero, saber cuál es el tipo elegido por el creador de la votación, luego si ha sido esta regla elegida, crear un método para efectuar el conteo de los votos aplicando esta regla y, tras esto, hacer que estos resultados sean mandados al módulo de votación. En el **módulo de visualizer**, mostraremos de manera sencilla estos resultados para que el creador de la votación puede ver de manera visual como ha acabado la votación y pueda tratar este resultado de la manera que él vea conveniente. Otro de los problemas que hemos encontrado, es que un usuario sólo puede acceder a su votación ofreciéndole una url en específico para una votación pero no tiene la posibilidad de visualizar todas las votaciones en las que se le permite votar si no que deben de ofrecerle una url por cada votación. Por ello, en el **módulo de cabina**, implementaremos un paso entre el logueo para la identificación y el acceder a la votación específica para votar. Entre estos pasos, accediendo a una url genérica, podrá visualizar un listado de todas las votaciones a la que puede acceder facilitando esta acción tanto a los usuarios como a las personas que crean las votaciones dado que así no debe de ofrecer una url a cada usuario pudiendo ser alguno de ellos olvidados. Ahora, el usuario podrá acceder a esta url y ver en cada momento si tiene alguna votación pendiente de votar y un listado completo de todas las votaciones. 
 
 # Visión global del proceso de desarrollo
 
-Para explicar la visión global del proceso de desarrollo vamos a poner como ejemplo como se ha implementado el algoritmo de recuento de votos el cual se encuentra en el módulo de postprocesado. El funcionamiento de este algoritmo se basa en repartir un número de escaños asignados a una votación por medio de la ley D’Hont.
+Para explicar la visión global del proceso de desarrollo vamos a poner como ejemplo como se ha implementado el algoritmo de recuento de votos el cual se encuentra en el módulo de postprocesado. El funcionamiento de este algoritmo se basa en repartir un número de escaños asignados a una votación por medio de la ley D’Hondt.
 Para asignar las tareas a realizar y llevar un control de las mismas se ha utilizado Github. Gracias a esta herramienta definimos las tareas, las asignamos a los miembros correspondientes y sabemos en que estado se encuentran en todo momento. En el caso de la funcionalidad que estamos poniendo de ejemplo se crean dos tareas: 
 
--	Implementar ley d’hont.
--	Test ley d’hont.
+-	Implementar Ley D’Hondt.
+-	Test Ley D’Hondt.
 
 A lo largo de la realización de la funcionalidad podría haber más tareas relacionadas como la solución de bug, pero estas son las prioritarias para su desempeño.
 Una vez creada la Issue en el tablero de Github cuyo estado siendo To Do, el miembro al que se le ha asignado la tarea es el responsable de decidir cuándo y como desarrollarla en función de las etiquetas de prioridad que tenga la Issue. Una vez que se dispone a empezar, lo primero que debe hacer es crear la rama correspondiente a esa tarea desde develop, esta es descrita según el id de la Issue, en el caso de que el id fuera #22 la rama en cuestión se denominaría feature/task-22 y posteriormente nos situaríamos en la rama recientemente creada, esto se realizaría gracias a los comandos:
@@ -88,13 +88,13 @@ Cuando comprueba que la funcionalidad implementada carece de fallos y funciona c
 -       Git fetch
 -       Git merge feature/task-22
 
-Posteriormente se solucionarían los conflictos en el caso de que los hubiera, se desplazaría la tarea a la columna Done y se cerraría la Issue. Con esto ya tendríamos implementado correctamente el algoritmo de la Ley d’hont en develop como esta tarea depende de otras como elegir este método de recuento y mostrar los resultados según el mismo se queda en develop hasta que es integrado con sus tareas dependientes, una vez que funciona en develop todo correcto se mergea el código 100 % limpio a master y será esta rama la que será desplegada. 
+Posteriormente se solucionarían los conflictos en el caso de que los hubiera, se desplazaría la tarea a la columna Done y se cerraría la Issue. Con esto ya tendríamos implementado correctamente el algoritmo de la Ley D’Hondt en develop como esta tarea depende de otras como elegir este método de recuento y mostrar los resultados según el mismo se queda en develop hasta que es integrado con sus tareas dependientes, una vez que funciona en develop todo correcto se mergea el código 100 % limpio a master y será esta rama la que será desplegada. 
 
 
 
-El proceso de desarrollo empieza por la definición de las tareas. Utilizábamos la herramienta de github.com en la pestaña _Projects_ para hacerlo. Dividiendo el trabajo en tareas, nos repartimos las tareas de desarrollo y de documentación para que cada uno tenga tareas de los dos tipos asignadas, tan sobre la documentacion que de programacion. Una vez las tareas repartidas, cada uno tenia que documentarse sobre su tarea, las tecnologias disponibles en Django para obtener el resultado deseado, y pensar a que otro compañero su tarea es relacionada. Por ejemplo, la tarea #1 de implementación de la ley d'Hondt está muy relacionada con la tarea #6 permitir la elección del método de postprocesado.
+El proceso de desarrollo empieza por la definición de las tareas. Utilizábamos la herramienta de github.com en la pestaña _Projects_ para hacerlo. Dividiendo el trabajo en tareas, nos repartimos las tareas de desarrollo y de documentación para que cada uno tenga tareas de los dos tipos asignadas, tan sobre la documentación que de programación. Una vez las tareas repartidas, cada uno tenia que documentarse sobre su tarea, las tecnologías disponibles en Django para obtener el resultado deseado, y pensar a que otro compañero su tarea es relacionada. Por ejemplo, la tarea #1 de implementación de la ley d'Hondt está muy relacionada con la tarea #6 permitir la elección del método de postprocesado.
 
-Cada tarea es asignada a un miembro del equipo quien trabaja en sus tareas necesarias para tener un vista simple y precisa de las etapas que seguir para implementar, testar y desplegar sus tareas. Trabajando con la herramienta Git, la organización del código se hizo mediante la creación de las _features_ . En efecto, la rama master quedaba primeramente sin modificación. Creábamos la rama develop desde master y las ramas relacionadas a cada tareas desde develop despues algunos ligeros commit de ajustes para permitir una base homogénéo a cada tarea. Las ramas especificas a las tareas se llaman _feature/task_NUMERODETAREA_ y en estes solo se desarollan modificaciones especificadas al _Issue_ relacionado. El desarollador hace commits y le _push_ hasta el remote de Git cuando proporciona resultados suficientes en local. Despues la rama se _merge_ en la rama develop cuando la _feature_ esta completa o en una rama que necesita el cambio echo para su propio desarollo, como por el ejemplo de las tareas #1 y #6 relacionado arriba. De la rama develop se hacen las pruebas y refactorizaciones potenciales y migraciones para que el codigo _mergado_ en master sea solo codigo 100% funcional y limpio.
+Cada tarea es asignada a un miembro del equipo quien trabaja en sus tareas necesarias para tener un vista simple y precisa de las etapas que seguir para implementar, testar y desplegar sus tareas. Trabajando con la herramienta Git, la organización del código se hizo mediante la creación de las _features_ . En efecto, la rama master quedaba primeramente sin modificación. Creábamos la rama develop desde master y las ramas relacionadas a cada tareas desde develop despues algunos ligeros commit de ajustes para permitir una base homogéneo a cada tarea. Las ramas especificas a las tareas se llaman _feature/task_NUMERODETAREA_ y en este solo se desarrollan modificaciones especificadas al _Issue_ relacionado. El desarollador hace commits y el _push_ hasta el remote de Git cuando proporciona resultados suficientes en local. Después la rama se _merge_ en la rama develop cuando la _feature_ esta completa o en una rama que necesita el cambio echo para su propio desarollo, como por el ejemplo de las tareas #1 y #6 relacionado arriba. De la rama develop se hacen las pruebas y refactorizaciones potenciales y migraciones para que el código _mergado_ en master sea solo código 100% funcional y limpio.
 
 
 ## El ejemplo de la implementación de la ley D'Hondt
@@ -105,7 +105,7 @@ Por eso, primeramente tenía que planificar este dos tareas juntas, creando prim
 
 # Entorno de desarrollo
 
-Para algunos el entorno de desarrollo escogido ha sido la instalación de ubuntu en un disco duro externo, otros han tomado la opción de trabajar en una partición de disco duro con el sistema operativo Ubuntu 20.04.3 LTS, siguendo el [Tutorial de installación de Decide](https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide_21-22) disponible aquí, se instala todo el software requisito para poder ejecutar la applicacion decide. El equipo utilizaba Visual Studio Code 1.61.2 como IDE y Git 2.25.1 como software de control de versiones.(Verificar) Se instalaba Python 3.8.8 
+Para algunos el entorno de desarrollo escogido ha sido la instalación de Ubuntu en un disco duro externo, otros han tomado la opción de trabajar en una partición de disco duro con el sistema operativo Ubuntu 20.04.3 LTS, siguiendo el [Tutorial de installación de Decide](https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide_21-22) disponible aquí, se instala todo el software requisito para poder ejecutar la aplicación decide. El equipo utilizaba Visual Studio Code 1.61.2 como IDE y Git 2.25.1 como software de control de versiones.(Verificar) Se instalaba Python 3.8.8 
 
 (DESCRIBIR)
 
@@ -115,13 +115,18 @@ Para algunos el entorno de desarrollo escogido ha sido la instalación de ubuntu
 * pycryptodome==3.6.6
 * djangorestframework==3.7.7
 * django-cors-headers==2.1.0
-* requests==2.18.4
+* requests==2.23.0
 * django-filter==1.1.0
-* psycopg2-binary==2.8.6
+* psycopg2-binary==2.8.4
 * django-rest-swagger==2.2.0
 * coverage==4.5.2
 * django-nose==1.4.6
 * jsonnet==0.12.1
+* django-heroku
+* gunicorn
+* django-chartjs
+* chartjs
+* selenium
 
 En primer lugar para instalar estos componentes nos debemos crear un entorno virtual de python y posteriormente activarlo. Esto se realiza a través del comando: python3 -m env nombre_entorno
 
@@ -167,6 +172,7 @@ Tipo de tarea:
 
 Enhacement: utilizada para desarrollar una nueva funcionalidad que mejore el desarrollo de decide.
 Bug: utilizada para corregir un fallo que haya surgido en el proyecto.
+Test: utilizada para desarrollar los tests de una funcionalidad o parte del código para aumentar la cobertura.
 Documentation: utilizada para desarrollar una tarea de documentación.
 
 Prioridad de la tarea:
@@ -174,7 +180,7 @@ Prioridad de la tarea:
 Se han establecido varios niveles de prioridad en función de la urgencia que conlleve la realización de la tarea.
 
 Incidencia prioridad 1: La tarea debe realizarse con la mayor brevedad posible.
-Incidencia prioridad 2: La tarea debe realizarse proximamente.
+Incidencia prioridad 2: La tarea debe realizarse próximamente.
 Incidencia prioridad 3: La tarea debe realizarse en algún momento del proyecto.
 
 Estado de las Issues:
