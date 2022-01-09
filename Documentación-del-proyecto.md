@@ -27,7 +27,7 @@ Por último, procederemos a exponer el número de horas invertidas por el equipo
 
 |Miembros del equipo	     | Commit | Líneas Añadidas | Líneas Borradas|  Test  |  Incremento     | Horas invertidas
 | --                         |  --    |  --             |  --            |  --    |   --            |      --
-|Frías Balbuena, Alvaro      |   113  |   +1054         |   -388         |   x    |   Listado de votaciones en cabina   |       x
+|Frías Balbuena, Alvaro      |   115  |   +1055         |   -389         |   4    |   Listado de votaciones en cabina   |       x
 |Chacón Romero, Luís         |   24   |   +331          |   -87          |   x    |   Ley D'Hondt y Ley Simple         |       x
 |Excoffier, Valentin         |   7    |   +38           |   -24          |   0    | Añadir posibilidad de elegir tipo de postprocesado|    x
 |Romero Caro, Manuel Antonio |   x    |   x             |   x            |   x    |   Mostrar de manera visual los votos efectuados    |   x
