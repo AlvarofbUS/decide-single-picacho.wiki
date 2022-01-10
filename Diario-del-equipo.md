@@ -61,7 +61,15 @@ Se han realizado 7 reuniones virtuales y el tiempo empleado en dichas reuniones 
 * Conclusiones:
     *  Se ha realizado la presentación en video requerida de nuestro proyecto. 
     *  Se han comentado problemas a solucionar y se ha dado a conocer el estado de cada proyecto.
-    *  Se ha propuesto realizar la entrega en la noche del domingo para ultimar y comprobar los últimos detalles.
+    *  Se ha propuesto realizar la entrega en la noche del lunes para ultimar y comprobar los últimos detalles.
+
+## Reunión 10/01
+* Asistentes: Luis Chacón Romero, Valentin Excoffier, Álvaro Frías Balbuena.
+* Resumen: Reunión para ultimar los detalles de la entrega.
+* Conclusiones:
+    *  Se ha terminado de realizar la documentación del proyecto.
+    *  Se ha comentado el esfuerzo de cada miembro a lo largo del proyecto.
+
 
 
  
