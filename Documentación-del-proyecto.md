@@ -29,7 +29,7 @@ Por último, procederemos a exponer el número de horas invertidas por el equipo
 | --                         |  --    |  --             |  --            |  --    |   --            |      --
 |Frías Balbuena, Alvaro      |   115  |   +1055         |   -389         |   4    |   Listado de votaciones en cabina   |       60
 |Chacón Romero, Luís         |   24   |   +331          |   -87          |   6    |   Ley D'Hondt y Ley Simple         |       45
-|Excoffier, Valentin         |   7    |   +38           |   -24          |   0    | Añadir posibilidad de elegir tipo de postprocesado|    x
+|Excoffier, Valentin         |   7    |   +38           |   -24          |   0    | Añadir posibilidad de elegir tipo de postprocesado|    25
 |Romero Caro, Manuel Antonio |   x    |   x             |   x            |   x    |   Mostrar de manera visual los votos efectuados    |   x
 
 # Descripción del sistema
@@ -176,15 +176,31 @@ Incidencia prioridad 3: La tarea debe realizarse en algún momento del proyecto.
 
 # Gestión del código fuente
 
-En el apartado del código fuente se ha acordado entre todos los miembros del equipo tanto las funcionalidades que se van a implementar, como el formato que se va a utilizar a la hora de realizar un commit, para ello cada miembro del equipo se ha instalado una plantilla, la cual a la hora de ejecutar el comando git commit automáticamente le aparece la siguiente plantilla:
+Para llevar la gestión del código fuente de nuestro proyecto hemos hecho uso de GitHub, que es donde hemos alojado nuestro repositorio y contiene todo el código e información necesaria de nuestro proyecto. Para trabajar en el proyecto hemos creado diferentes ramas de trabajo diferenciadas algunas en su nombre la utilidad de dichas ramas más dos ramas principales que explicaremos a continuación: 
+
+* **master:** Rama principal del proyecto en la que está alojada el código de la aplicación y que tiene que ser perfectamente funcional dado que posee el código de la aplicación que podemos visualizar en producción.
+
+* **develop:** Segunda rama principal del proyecto. Igualada en master en su inicio. En ella integraremos las diferentes funcionalidades que vayamos desarrollando junto a la resolución de errores en caso de que sea necesario. Al finalizar un sprint o milestone (M2 y M3 en nuestro caso) esta rama debe de estar funcional y será mergeada a la rama **master** para subir los nuevos cambios a producción.
+
+* **feature/task-id_issue:** Ramas creadas por los desarrolladores para añadir en ella una nueva funcionalidad al proyecto. El desarrollador, una vez de por terminada su tarea y esta sea revisada y verificada por los compañeros, mergeará esta rama a develop.
+
+* **test/task-id_issue:** Rama creada para realizar los tests que comprueben que las diferentes funcionalidades funcionan correctamente y aumentar la cobertura de nuestro código. Gracias a estas ramas podremos descubrir nuevos errores que en la creación de la funcionalidad se pasaron por alto. Una vez se verifique que todos los tests creados funcionan correctamente (comando: python ./manage.py test [módulo]) se podrá mergear esta rama a la rama develop.
+
+* **hotfix/task-id_issue:** Rama creado únicamente en el caso de que se haya descubierto un error grave en la rama de producción y sea necesario corregirlo con la mayor brevedad posible. Una vez evaluado el problema y corregido, esta rama será mergeada a master para la corrección del error encontrado.
+
+Las ramas **feature/task-id_issue** y las ramas **test/task-id_issue** se crearán a partir de la rama **develop** de nuestro proyecto. Sin embargo, las ramas **hotfix/task-id_issue** como su fin es arreglar errores de **master**, se crearán a partir de esta rama.
+
+Además, hemos establecido una plantilla para los commits que vamos a tener que realizar en el proyecto con el fin de mostrar de manera homogénea una información relevante y útil a la hora de hacerlos y evitar malas prácticas que, debido a veces por reiteración en subida de commits debido a un error normalmente, acaban añadiéndose commits sin ninguna información relevante y que ensucian el log del proyecto. La plantilla establecida de commits es la siguiente:
 
 (Tipo Commit) Cabecera
 ----------------------
 Descripción
 
-Respecto a la gestión del código, hemos optado por la creación de dos ramas principales, "master" en la cual se suben los cambios realizados a lo largo de cada sprint funcionales y testeados listos para el despliegue y otra rama principal "develop" a la cual cada desarrollador con la ayuda y revisión del resto subirá sus cambios una vez se haya garantizado su correcto funcionamiento. En cuanto a la creación de ramas, una vez se le ha asignado una tarea a un miembro, se crea una nueva Issue de la forma descrita en el apartado gestión de incidencias, esa nueva Issue tiene un identificador único que será utilizado para describir el nombre de la rama que implementa esa tarea, de modo que si se crea una Issue para implementar el algoritmo ley simple (feature) con id #22, el nombre de la rama será feature/task-22. En esa rama el desarrollador irá realizando los cambios que el vea convenientes mediante git commit y git push, una vez ha comprobado que funciona correctamente los demás miembros del grupo revisan el trabajo realizado y posteriormente esa rama se mergea con develop con el fin de evitar subir código defectuoso a dicha rama. Las herramientas utilizadas para llevar a cabo la gestión del código fuente han sido GitKraken, Visual Studio Code y su propia terminal.
+* **Tipo Commit:** los tipos establecidos son: Fix, Feature, Test y Hotfix
 
+* **Cabecera:** descripción breve sobre la intención del commits y lo que se está pretendiendo añadir a la rama.
 
+* **Descripción:** mostrado en este campo el motivo del commit y lo que se ha solucionado con los cambios realizados a los diferentes ficheros.
 # Integración Continua
 
 La integración continua tiene el objetivo principal de comprobar el funcionamiento de nuestra aplicación desarrollada haciendo uso de distintas herramientas para la validación. Las herramientas usadas son las siguientes:
